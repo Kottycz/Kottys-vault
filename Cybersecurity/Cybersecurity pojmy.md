@@ -72,3 +72,13 @@ Přehled pojmů ve Slovníku, roztříděný podle typu.
 - Zákony a standardy: [[GDPR]], [[HIPAA]], [[PCI DSS]], [[NIST]], [[ISO 27001]], [[ENISA]]
 - Ochrana: [[MFA]], [[hash|Hash]], [[DRP]], [[UTM]]
 - CTI a OSINT nástroje: [[JA3]], [[YARA]], [[MISP]], [[ASN]], [[WHOIS]], [[Shodan]], [[URL]]
+
+## Cyber Kill Chain
+
+- Zápis: [[01_Cyber_Kill_Chain|Cyber Kill Chain]]
+- Modely: [[Cyber Kill Chain]], [[MITRE ATT&CK]], [[Unified Kill Chain]]
+- Průzkum a doručení: [[sběr e-mailů|Sběr e-mailů]], [[spearphishing|Spearphishing]], [[USB drop attack]], [[watering hole attack|Watering hole attack]]
+- Příprava a zneužití: [[payload|Payload]], [[makro|Makro]], [[zero-day|Zero-day]], [[eskalace oprávnění|Eskalace oprávnění]]
+- Instalace: [[backdoor|Backdoor]], [[perzistence|Perzistence]], [[web shell|Web shell]], [[Meterpreter]], [[timestomping|Timestomping]]
+- Ovládání a akce: [[C2]], [[DNS tunelování]], [[laterální pohyb|Laterální pohyb]], [[exfiltrace|Exfiltrace]], [[Shadow Copy]]
+- Hrozby: [[vnitřní hrozba|Vnitřní hrozba]]
