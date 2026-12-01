@@ -25,7 +25,7 @@ int cislo = int.Parse(Console.ReadLine());   // "ahoj" -> program spadne
 ## 1. TryParse
 
 ```csharp
-bool povedlo = int.TryParse(text, out int cislo);
+bool povedlo = int.TryParse(text, out cislo);
 ```
 
 - vrátí `true` – převod se povedl, číslo je v `cislo`
@@ -33,7 +33,7 @@ bool povedlo = int.TryParse(text, out int cislo);
 - `out` – přes něj metoda vrací převedené číslo do proměnné
 
 ```csharp
-if (int.TryParse(Console.ReadLine(), out int cislo))
+if (int.TryParse(Console.ReadLine(), out cislo))
 {
     Console.WriteLine($"Zadal jsi {cislo}");
 }
