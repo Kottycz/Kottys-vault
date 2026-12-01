@@ -69,4 +69,6 @@ while (!int.TryParse(Console.ReadLine(), out a))
 string s = a.ToString();   // "42"
 ```
 
-**Souvisí:** [[readline]], [[string]], [[int]], [[double]], [[datovy_typ]], [[pretypovani]]
+Druhý způsob kontroly vstupu je [[try_catch|try-catch]] – srovnání v [[06_Kontrola_vstupu]].
+
+**Souvisí:** [[readline]], [[string]], [[int]], [[double]], [[datovy_typ]], [[pretypovani]], [[try_catch]], [[06_Kontrola_vstupu]]

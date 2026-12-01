@@ -54,4 +54,6 @@ Console.WriteLine($"Součet čísel {cislo1} a {cislo2} je {vysledek}.");
 
 U výpisu probíhá **[[implicitni_konverze|implicitní konverze]]** čísla na `string` – není třeba ho převádět ručně.
 
-**Souvisí:** [[01_Operatory_promenne]], [[03_Podminky]], [[04_Cykly]], [[05_Pole]]
+Když uživatel nezadá číslo, `Parse` spadne – ošetření viz [[06_Kontrola_vstupu]].
+
+**Souvisí:** [[01_Operatory_promenne]], [[03_Podminky]], [[04_Cykly]], [[05_Pole]], [[06_Kontrola_vstupu]]
