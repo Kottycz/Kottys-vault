@@ -418,40 +418,42 @@ http.request.method == "POST"
 
 ## Otázky z místnosti
 
+*(nevyplněno – doplním sám)*
+
 | Úkol | Otázka | Odpověď |
 | :-- | :-- | :-- |
-| Nmap | počet TCP Connect skenů | `1000` |
-| | typ skenu na TCP port 80 | `TCP Connect` |
-| | počet „UDP close port" zpráv | `1083` |
-| | otevřený UDP port v rozsahu 55–70 | `68` |
-| ARP | ARP requesty útočníka | `284` |
-| | HTTP pakety přijaté útočníkem | `90` |
-| | počet zachycených jmen a hesel | `6` |
-| | heslo „Client986" | `clientnothere!` |
-| | komentář „Client354" | `Nice work!` |
-| DHCP/NBNS/Kerberos | MAC „Galaxy A30" | `9a:81:41:cb:96:6c` |
-| | NetBIOS registrace „LIVALJM" | `16` |
-| | kdo chtěl IP `172.16.13.85` | `Galaxy-A12` |
-| | IP uživatele „u5" | `10[.]1[.]12[.]2` |
-| | hostname v Kerberos | `xp1$` |
-| Tunel | protokol v ICMP tunelu | `SSH` |
-| | hlavní doména DNS tunelu | `dataexfil[.]com` |
-| FTP | neúspěšná přihlášení | `737` |
-| | velikost souboru účtu „ftp" | `39424` |
-| | nahraný soubor | `resume.doc` |
-| | příkaz pro práva | `CHMOD 777` |
-| HTTP | počet anomálních user-agentů | `6` |
-| | paket s překlepem v user-agentu | `52` |
-| | začátek útoku Log4j – paket | `444` |
-| | IP z dekódovaného base64 | `62[.]210[.]130[.]250` |
-| HTTPS | Client Hello na accounts.google.com – rámec | `16` |
-| | počet HTTP2 paketů po dešifrování | `115` |
-| | authority hlavička rámce 322 | `safebrowsing[.]googleapis[.]com` |
-| | flag | `FLAG{THM-PACKETMASTER}` |
-| Credentials | paket s HTTP Basic Auth | `237` |
-| | paket s prázdným heslem | `170` |
-| Firewall | ipfw – deny source IPv4 (paket 99) | `add deny ip from 10.121.70.151 to any in` |
-| | ipfw – allow destination MAC (paket 231) | `add allow MAC 00:d0:59:aa:af:80 any in` |
+| Nmap |  |  |
+| |  |  |
+| |  |  |
+| |  |  |
+| ARP |  |  |
+| |  |  |
+| |  |  |
+| |  |  |
+| |  |  |
+| DHCP/NBNS/Kerberos |  |  |
+| |  |  |
+| |  |  |
+| |  |  |
+| |  |  |
+| Tunel |  |  |
+| |  |  |
+| FTP |  |  |
+| |  |  |
+| |  |  |
+| |  |  |
+| HTTP |  |  |
+| |  |  |
+| |  |  |
+| |  |  |
+| HTTPS |  |  |
+| |  |  |
+| |  |  |
+| |  |  |
+| Credentials |  |  |
+| |  |  |
+| Firewall |  |  |
+| |  |  |
 
 - **defanged** formát = tečky v hranatých závorkách (`10[.]1[.]12[.]2`), aby adresa nešla omylem otevřít
 

@@ -108,9 +108,11 @@ Strategie: identifikovat a klasifikovat data → **hodnotit rizika** → bezpeč
 
 ## Otázky z místnosti
 
+*(nevyplněno – doplním sám)*
+
 | Otázka | Odpověď |
 | :-- | :-- |
-| Jste doktor a načítáte data pacienta. K jakým datům přistupujete? | **Zdravotní informace** |
+| Jste doktor a načítáte data pacienta. K jakým datům přistupujete? |  |
 
 ## Související
 

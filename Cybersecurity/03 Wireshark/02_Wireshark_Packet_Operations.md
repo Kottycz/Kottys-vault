@@ -272,27 +272,29 @@ Menu **Statistics** – celkový obraz provozu (rozsah, protokoly, koncové body
 
 ## Otázky z místnosti (Exercise.pcapng)
 
+*(nevyplněno – doplním sám)*
+
 | Otázka | Odpověď |
 | :-- | :-- |
-| IP hostitele začínajícího na „bbc" | `199.232.24.81` |
-| počet IPv4 konverzací | `435` |
-| bajtů (k) z MAC „Micro-St" | `7474` |
-| počet IP spojených s „Kansas City" | `4` |
-| IP organizace „Blicnet" | `188.246.82.7` |
-| nejpoužívanější cílová IPv4 | `10.100.1.33` |
-| max. doba požadavku na službu DNS | `0.467897` |
-| počet HTTP požadavků na `rad[.]msn[.]com` | `39` |
-| počet IP paketů | `81420` |
-| pakety s TTL < 10 | `66` |
-| pakety s TCP portem 4444 | `632` |
-| HTTP GET na port 80 | `527` |
-| DNS dotazy typu A | `51` |
-| IIS servery – pakety ne z portu 80 | `21` |
-| IIS servery – verze 7.5 | `71` |
-| pakety s porty 3333, 4444, 9999 | `2235` |
-| pakety se **sudým** TTL | `77289` |
-| profil „Checksum Control" – Bad TCP Checksum | `34185` |
-| existující tlačítko filtru – zobrazené pakety | `261` |
+| IP hostitele začínajícího na „bbc" |  |
+| počet IPv4 konverzací |  |
+| bajtů (k) z MAC „Micro-St" |  |
+| počet IP spojených s „Kansas City" |  |
+| IP organizace „Blicnet" |  |
+| nejpoužívanější cílová IPv4 |  |
+| max. doba požadavku na službu DNS |  |
+| počet HTTP požadavků na `rad[.]msn[.]com` |  |
+| počet IP paketů |  |
+| pakety s TTL < 10 |  |
+| pakety s TCP portem 4444 |  |
+| HTTP GET na port 80 |  |
+| DNS dotazy typu A |  |
+| IIS servery – pakety ne z portu 80 |  |
+| IIS servery – verze 7.5 |  |
+| pakety s porty 3333, 4444, 9999 |  |
+| pakety se **sudým** TTL |  |
+| profil „Checksum Control" – Bad TCP Checksum |  |
+| existující tlačítko filtru – zobrazené pakety |  |
 
 ### Filtry k otázkám
 

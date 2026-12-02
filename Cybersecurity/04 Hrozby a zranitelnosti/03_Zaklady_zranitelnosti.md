@@ -103,17 +103,19 @@ Zranitelnosti se často **kombinují** – malá (zjištění verze) vede k velk
 
 ## Otázky z místnosti
 
+*(nevyplněno – doplním sám)*
+
 | Otázka | Odpověď |
 | :-- | :-- |
-| Účet z „uživatele" na „správce" – typ zranitelnosti | **Operační systém** |
-| Obejití přihlášení přes cookies | **Aplikační logika** |
-| Rok první verze CVSS | **2005** |
-| Rámec podle rizika pro organizaci | **VPR** |
-| Rámec zdarma a open source | **CVSS** |
-| Počet CVE v NVD za červenec 2021 | **1554** |
-| Autor Exploit-DB | **OffSec** |
-| Typ zranitelnosti k zjištění názvu a verze | **Version Disclosure** |
-| Flag z ukázky ACKme | **THM{ACKME_ENGAGEMENT}** |
+| Účet z „uživatele" na „správce" – typ zranitelnosti |  |
+| Obejití přihlášení přes cookies |  |
+| Rok první verze CVSS |  |
+| Rámec podle rizika pro organizaci |  |
+| Rámec zdarma a open source |  |
+| Počet CVE v NVD za červenec 2021 |  |
+| Autor Exploit-DB |  |
+| Typ zranitelnosti k zjištění názvu a verze |  |
+| Flag z ukázky ACKme |  |
 
 ## Související
 

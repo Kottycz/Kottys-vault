@@ -266,25 +266,27 @@ TryHackMe: **FGP-Wireshark: Basics** (první ze tří místností o Wiresharku).
 
 ## Otázky z místnosti (Exercise.pcapng)
 
+*(nevyplněno – doplním sám)*
+
 | Otázka | Odpověď |
 | :-- | :-- |
-| soubor pro screenshoty / pro otázky | `http1.pcapng` / `Exercise.pcapng` |
-| flag v capture file comments | `TryHackMe_Wireshark_Demo` |
-| celkový počet paketů | `58620` |
-| SHA256 souboru | `f446de335565fb0b0ee5e5a3266703c778b2f3dfad7efeaeccb2da5641a6d6eb` |
-| paket 38 – značkovací jazyk pod HTTP | `eXtensible Markup Language` |
-| datum doručení paketu | `05/13/2004` |
-| TTL | `47` |
-| TCP payload | `424` |
-| e-tag | `9a01a-4696-7e354b00` |
-| „r4w" v detailech – artist 1 | `r4w8173` |
-| komentář paketu 12 | `911cd574a42865a956ccde2d04495ebf` |
-| jméno „alien" z .txt souboru | `PACKETMASTER` |
-| počet varování v Expert Info | `1636` |
-| paket 4 → HTTP Apply as Filter – dotaz | `http` |
-| počet zobrazených paketů | `1089` |
-| paket 33790 Follow Stream – počet umělců | `3` |
-| druhý umělec | `Blad3` |
+| soubor pro screenshoty / pro otázky |  |
+| flag v capture file comments |  |
+| celkový počet paketů |  |
+| SHA256 souboru |  |
+| paket 38 – značkovací jazyk pod HTTP |  |
+| datum doručení paketu |  |
+| TTL |  |
+| TCP payload |  |
+| e-tag |  |
+| „r4w" v detailech – artist 1 |  |
+| komentář paketu 12 |  |
+| jméno „alien" z .txt souboru |  |
+| počet varování v Expert Info |  |
+| paket 4 → HTTP Apply as Filter – dotaz |  |
+| počet zobrazených paketů |  |
+| paket 33790 Follow Stream – počet umělců |  |
+| druhý umělec |  |
 
 ## Související
 

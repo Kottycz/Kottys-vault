@@ -142,14 +142,16 @@ S přímým přístupem může útočník:
 
 Úkol: přiřadit techniky do fází kill chainu (statický web):
 
+*(techniky doplním sám – nabídka: exploit public-facing application · data from local system · powershell · dynamic linker hijacking · spearphishing attachment · fallback channels)*
+
 | Fáze | Technika ze cvičení |
 | :-- | :-- |
-| Weaponization | **powershell** |
-| Delivery | **spearphishing attachment** |
-| Exploitation | **exploit public-facing application** |
-| Installation | **dynamic linker hijacking** |
-| Command & Control | **fallback channels** |
-| Actions on Objectives | **data from local system** |
+| Weaponization |  |
+| Delivery |  |
+| Exploitation |  |
+| Installation |  |
+| Command & Control |  |
+| Actions on Objectives |  |
 
 ## Nevýhody Cyber Kill Chain
 
@@ -174,18 +176,20 @@ S přímým přístupem může útočník:
 
 ## Otázky z místnosti
 
+*(nevyplněno – doplním sám)*
+
 | Otázka | Odpověď |
 | :-- | :-- |
-| Nástroj s webovým rozhraním, který zpřístupňuje OSINT nástroje | **OSINT Framework** |
-| Proces shromažďování e-mailů během průzkumu | **Sběr e-mailů** |
-| Skupina příkazů v dokumentech Office (automatizace, zneužívá se) | **Makro** |
-| Útok na web, který skupina lidí pravidelně navštěvuje | **Watering hole attack** |
-| Útok na zranitelnost, o které výrobci nevědí | **Zero-day Exploit** |
-| Úprava časových atributů souboru | **Timestomping** |
-| Škodlivý skript na webovém serveru pro udržení přístupu | **Web shell** |
-| C2 přes pravidelné DNS dotazy na doménu útočníka | **DNS Tunneling** |
-| Technologie Windows pro snímky souborů i za běhu | **Shadow Copy** |
-| Flag z praktické analýzy (Target) | **THM{7HR347_1N73L_12_4w35om3}** |
+| Nástroj s webovým rozhraním, který zpřístupňuje OSINT nástroje |  |
+| Proces shromažďování e-mailů během průzkumu |  |
+| Skupina příkazů v dokumentech Office (automatizace, zneužívá se) |  |
+| Útok na web, který skupina lidí pravidelně navštěvuje |  |
+| Útok na zranitelnost, o které výrobci nevědí |  |
+| Úprava časových atributů souboru |  |
+| Škodlivý skript na webovém serveru pro udržení přístupu |  |
+| C2 přes pravidelné DNS dotazy na doménu útočníka |  |
+| Technologie Windows pro snímky souborů i za běhu |  |
+| Flag z praktické analýzy (Target) |  |
 
 ## Související
 

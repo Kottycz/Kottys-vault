@@ -132,27 +132,29 @@ grep -ic "^received:" Email1.eml       # počet Received = počet skoků
 
 ## Otázky z místnosti
 
+*(nevyplněno – doplním sám)*
+
 | Otázka | Odpověď |
 | :-- | :-- |
-| Co je Cisco Talos Intelligence Group? | **CTI** |
-| Typ CTI s detaily jako IP adresy | **Technická** |
-| Výhoda CTI – kontext pro rychlou reakci | **Rychlá reakce** |
-| Aspekt CTI – analýza dat z různých zdrojů | **Shromažďování dat** |
-| Cisco Umbrella rank TryHackMe (urlscan) | **345612** |
-| Počet domén (urlscan) | **13** |
-| Registrátor domény | **NAMECHEAP INC** |
-| Hlavní IP TryHackMe | **2606:4700:10::ac43:1b0a** |
-| Alias malwaru u IOC 212.192.246.30:5555 (ThreatFox) | **Katana** |
-| Malware s JA3 51c64c77e60f3980eea90869b68c58a8 | **Dridex** |
-| Síť s [[ASN]] AS14061 (URLhaus) | **DIGITALOCEAN-ASN** |
-| Země IP 178.134.47.166 (FeodoTracker) | **Georgia** |
-| Email1 – za koho se útočník vydává | **LinkedIn** |
-| Email1 – odesílatel | **darkabutla@sc500.whpservers.com** |
-| Email1 – příjemce | **cabbagecare@hotsmail.com** |
-| Email1 – počet skoků | **4** |
-| Email2 – příjemce | **chris.lyons@supercarcenterdetroit.com** |
-| Email3 – název přílohy | **Sales_Receipt 5606.xls** |
-| Email3 – malware v příloze | **Dridex** |
+| Co je Cisco Talos Intelligence Group? |  |
+| Typ CTI s detaily jako IP adresy |  |
+| Výhoda CTI – kontext pro rychlou reakci |  |
+| Aspekt CTI – analýza dat z různých zdrojů |  |
+| Cisco Umbrella rank TryHackMe (urlscan) |  |
+| Počet domén (urlscan) |  |
+| Registrátor domény |  |
+| Hlavní IP TryHackMe |  |
+| Alias malwaru u IOC 212.192.246.30:5555 (ThreatFox) |  |
+| Malware s JA3 51c64c77e60f3980eea90869b68c58a8 |  |
+| Síť s [[ASN]] AS14061 (URLhaus) |  |
+| Země IP 178.134.47.166 (FeodoTracker) |  |
+| Email1 – za koho se útočník vydává |  |
+| Email1 – odesílatel |  |
+| Email1 – příjemce |  |
+| Email1 – počet skoků |  |
+| Email2 – příjemce |  |
+| Email3 – název přílohy |  |
+| Email3 – malware v příloze |  |
 
 ## Související
 
