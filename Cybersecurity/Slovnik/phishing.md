@@ -15,6 +15,7 @@ Podvodná zpráva, která se tváří jako důvěryhodná a chce po oběti heslo
 
 - typický začátek útoku
 - kontrola: odesílatel, hlavičky, [[SPF]]/[[DKIM]]/[[DMARC]], odkazy, přílohy
-- nástroj: [[PhishTool]]
+- nástroj na analýzu: [[PhishTool]]
+- nástroje na simulaci kampaní: [[SET]], [[Gophish]]
 
-**Souvisí:** [[PhishTool]], [[SPF]]
+**Souvisí:** [[PhishTool]], [[SPF]], [[SET]], [[Gophish]], [[spearphishing]]

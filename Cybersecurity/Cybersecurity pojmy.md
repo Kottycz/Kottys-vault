@@ -82,3 +82,9 @@ Přehled pojmů ve Slovníku, roztříděný podle typu.
 - Instalace: [[backdoor|Backdoor]], [[perzistence|Perzistence]], [[web shell|Web shell]], [[Meterpreter]], [[timestomping|Timestomping]]
 - Ovládání a akce: [[C2]], [[DNS tunelování]], [[laterální pohyb|Laterální pohyb]], [[exfiltrace|Exfiltrace]], [[Shadow Copy]]
 - Hrozby: [[vnitřní hrozba|Vnitřní hrozba]]
+
+## Sociální inženýrství a phishing
+
+- Zápisy: [[01_SET_Social_Engineering_Toolkit|SET]], [[02_Gophish|Gophish]]
+- Nástroje: [[SET]], [[Gophish]], [[Kali Linux]], [[website cloner|Website cloner]]
+- Techniky: [[phishing|Phishing]], [[spearphishing|Spearphishing]], [[reverse shell|Reverse shell]], [[keylogger|Keylogger]], [[landing page|Landing page]]
