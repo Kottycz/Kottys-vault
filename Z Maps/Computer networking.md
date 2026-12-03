@@ -46,6 +46,8 @@
 ## Bezpečnost
 - [[Zaklady_sitove_bezpecnosti]]
 
+## Videa
+- [[Jeremy's IT Lab – CCNA]]
 
 ## Slovníček pojmů
 
