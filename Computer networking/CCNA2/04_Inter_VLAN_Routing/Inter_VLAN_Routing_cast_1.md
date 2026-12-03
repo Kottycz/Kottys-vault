@@ -70,8 +70,7 @@ Pointa: provoz mezi dvěma VLAN musí **až na router a zpátky po stejném kabe
 - porty dole jsou rozdělené do VLAN1 (PC1) a VLAN2 (PC2),
 - provoz mezi VLAN se přesměruje **přímo uvnitř switche**, nikam ven na router nejde.
 
-> [!warning] Nejisté
-> Pravá část byla na tabuli nedokreslená. Jisté je: nadpis „S-L3 (L2)", box S-L3, porty dole rozdělené na VLAN1 (PC1) a VLAN2 (PC2) a nad boxem čárami vyvedené popisky VLAN (podobně jako podrozhraní u routeru). Že jde o **SVI**, je výklad podle učiva, na tabuli to slovo nebylo. Význam „(L2)" a jeden popisek vlevo od boxu nejsou jisté – ověřit u učitele.
+**Srovnání obou stran:** vyvedené VLAN u S-L3 jsou **stejná funkce jako podrozhraní routeru vlevo**. Router má pro každou VLAN [[subinterface|podrozhraní]], přepínač vrstvy 3 má pro každou VLAN virtuální rozhraní ([[SVI]]). V obou případech zařízení umí s VLAN pracovat a směrovat mezi nimi, rozdíl je jen v tom, že S-L3 to dělá sám uvnitř a provoz nemusí po trunku k routeru a zpátky.
 
 **Souvisí:** [[Inter-VLAN routing]], [[Router-on-a-Stick]], [[subinterface]], [[přepínač vrstvy 3]], [[SVI]], [[VLAN]], [[VLAN trunk]], [[802.1Q]], [[nativní VLAN]], [[router]], [[směrovací tabulka]], [[příkazy show]], [[default gateway]], [[Sprava_switche_SVI]]
 
