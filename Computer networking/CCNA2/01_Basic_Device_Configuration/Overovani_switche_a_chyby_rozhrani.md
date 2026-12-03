@@ -12,8 +12,8 @@ Rozcestník [[Basic_Device_Configuration]]. Viz [[running-config]], [[startup-co
 | [[flash]] | `show flash` |
 | hardware a software | `show version` |
 | historie příkazů | `show history` |
-| IP informace o rozhraní | `show ip interface [id]` / `show ipv6 interface [id]` |
-| MAC tabulka | `show mac-address-table` / `show mac address-table` |
+| [[IP adresa|IP]] informace o rozhraní | `show ip interface [id]` / `show ipv6 interface [id]` |
+| [[MAC adresa|MAC]] tabulka | `show mac-address-table` / `show mac address-table` |
 
 ## Ověření portu přes running-config
 
@@ -30,7 +30,7 @@ interface Vlan99
 ip default-gateway 172.17.99.1
 ```
 
-Ukazuje: F0/18 ve správcovské [[VLAN]] 99, [[SVI]] VLAN 99 s IP, [[default gateway]].
+Ukazuje: F0/18 ve správcovské [[VLAN]] 99, [[SVI]] VLAN 99 s [[IP adresa|IP]], [[default gateway]].
 
 ## show interfaces
 
@@ -53,8 +53,8 @@ FastEthernet0/18 is up, line protocol is up (connected)
 
 | Chyba | Význam |
 |---|---|
-| **Input errors** | součet chyb: runts, giants, no buffer, CRC, frame, overrun, ignored |
-| **[[runt|Runts]]** | rámce menší než minimum pro médium, Ethernet rámec **pod 64 B** |
+| **Input errors** | součet chyb: runts, giants, no buffer, [[CRC]], frame, overrun, ignored |
+| **[[runt|Runts]]** | rámce menší než minimum pro médium, [[Ethernet]] rámec **pod 64 B** |
 | **[[giant|Giants]]** | rámce nad maximum, Ethernet rámec **nad 1 518 B** |
 | **[[CRC]]** | vypočtený checksum se neshoduje s přijatým |
 | **Output errors** | součet všech chyb, které zabránily odeslání datagramů |

@@ -14,7 +14,7 @@ Sítě [[VLAN]] v přepínané síti umožňují uživatelům v různých odděl
 - [[Management VLAN]]
 - [[Voice VLAN]]
 
-**[[VLAN trunk|VLAN Trunks]]** - VLAN trunky umožňují šíření veškerého VLAN provozu mezi přepínači. To umožňuje zařízením připojeným k různým přepínačům, ale ve stejné VLAN, komunikovat bez nutnosti použití [[router|routeru]].
+**[[VLAN trunk|VLAN Trunks]]** - [[VLAN]] trunky umožňují šíření veškerého VLAN provozu mezi přepínači. To umožňuje zařízením připojeným k různým přepínačům, ale ve stejné VLAN, komunikovat bez nutnosti použití [[router|routeru]].
 
 Sítě VLAN jsou přidruženy k jednotlivým portům přepínače a konfigurovány na nich. Zařízení připojená k těmto portům nemají pojem VLAN. Tato zařízení jsou však konfigurována s [[IP adresa|IP adresováním]] a jsou členy specifické IP sítě.
 
@@ -24,7 +24,7 @@ Sítě VLAN jsou přidruženy k jednotlivým portům přepínače a konfigurová
 
 ## Vytváření sítí VLAN
 
-Vytváření sítí VLAN, stejně jako většina ostatních aspektů síťování, je otázkou zadání příslušných příkazů:
+Vytváření sítí [[VLAN]], stejně jako většina ostatních aspektů síťování, je otázkou zadání příslušných příkazů:
 
 Sítě VLAN s normálním dosahem na těchto přepínačích jsou číslovány od 1 do 1 005 a sítě VLAN s rozšířeným dosahem jsou číslovány od 1 006 do 4 094.
 

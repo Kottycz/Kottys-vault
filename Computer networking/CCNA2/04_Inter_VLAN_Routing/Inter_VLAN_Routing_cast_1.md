@@ -8,13 +8,13 @@ Hostitelé v jedné síti VLAN komunikovat s hostiteli v jiné síti VLAN nemoho
 
 ## Možnosti směrování mezi VLAN
 
-1. tradiční (legacy) směrování mezi VLAN
+1. tradiční (legacy) směrování mezi [[VLAN]]
 2. [[Router-on-a-Stick]]
 3. Přepínač vrstvy 3 využívající přepínaná virtuální rozhraní ([[SVI]])
 
 ## ad 2) Router-on-a-Stick
 
-Pro směrování provozu mezi více VLAN v síti vyžaduje pouze jedno fyzické [[Ethernet|ethernetové]] rozhraní. Ethernetové rozhraní routeru Cisco [[IOS]] je konfigurováno jako trunk [[802.1Q]] a připojeno k portu [[VLAN trunk|trunku]] na přepínači Layer 2 (software-based virtual sub-interfaces). Každý [[subinterface|sub-interface]] je nezávisle konfigurován s [[IP adresa|IP adresou]] a přiřazením k VLAN. Když „tagovaný" rámec VLAN vstoupí do rozhraní routeru, přijme ho podrozhraní zdrojové VLAN podle tagu. Router paket směruje podle cílové IP adresy a odešle ho přes podrozhraní cílové VLAN s novým tagem.
+Pro směrování provozu mezi více [[VLAN]] v síti vyžaduje pouze jedno fyzické [[Ethernet|ethernetové]] rozhraní. Ethernetové rozhraní routeru Cisco [[IOS]] je konfigurováno jako trunk [[802.1Q]] a připojeno k portu [[VLAN trunk|trunku]] na přepínači Layer 2 (software-based virtual sub-interfaces). Každý [[subinterface|sub-interface]] je nezávisle konfigurován s [[IP adresa|IP adresou]] a přiřazením k VLAN. Když „tagovaný" rámec VLAN vstoupí do rozhraní routeru, přijme ho podrozhraní zdrojové VLAN podle tagu. Router paket směruje podle cílové IP adresy a odešle ho přes podrozhraní cílové VLAN s novým tagem.
 
 Př. pro Router R1 Subinterfaces:
 
@@ -61,14 +61,14 @@ PC1 → S1 → trunk nahoru → R (přijde na podrozhraní VLAN1)
   → stejný trunk dolů → S1 → trunk → S2 → PC ve VLAN2
 ```
 
-Pointa: provoz mezi dvěma VLAN musí **až na router a zpátky po stejném kabelu**, i když jsou obě PC fyzicky kousek od sebe. Proto je trunk k routeru úzké hrdlo.
+Pointa: provoz mezi dvěma [[VLAN]] musí **až na router a zpátky po stejném kabelu**, i když jsou obě PC fyzicky kousek od sebe. Proto je trunk k routeru úzké hrdlo.
 
 ### Vpravo: přepínač vrstvy 3 (S-L3)
 
 - jeden [[přepínač vrstvy 3|switch]], který umí L3 (směrování) i L2 (přepínání) – proto na tabuli „S-L3 (L2)",
 - uvnitř má rozhraní pro VLAN1 a VLAN2 ([[SVI]]),
 - porty dole jsou rozdělené do VLAN1 (PC1) a VLAN2 (PC2),
-- provoz mezi VLAN se přesměruje **přímo uvnitř switche**, nikam ven na router nejde.
+- provoz mezi [[VLAN]] se přesměruje **přímo uvnitř switche**, nikam ven na [[router]] nejde.
 
 **Srovnání obou stran:** vyvedené VLAN u S-L3 jsou **stejná funkce jako podrozhraní routeru vlevo**. Router má pro každou VLAN [[subinterface|podrozhraní]], přepínač vrstvy 3 má pro každou VLAN virtuální rozhraní ([[SVI]]). V obou případech zařízení umí s VLAN pracovat a směrovat mezi nimi, rozdíl je jen v tom, že S-L3 to dělá sám uvnitř a provoz nemusí po trunku k routeru a zpátky.
 

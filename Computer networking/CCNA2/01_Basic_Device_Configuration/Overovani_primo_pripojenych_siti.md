@@ -26,7 +26,7 @@ R1# show ipv6 route
 ```
 
 - **C** = přímo připojená síť (connected).
-- **L** = lokální adresa rozhraní (/32 u [[IPv4]], /128 u IPv6).
+- **L** = lokální adresa rozhraní (/32 u [[IPv4]], /128 u [[IPv6]]).
 - Pro každou nakonfigurovanou síť na up/up rozhraní vzniknou dva záznamy: **C** (síť) a **L** (adresa routeru). Viz [[směrovací tabulka]].
 - IPv6 [[multicast]] **FF02::** (např. FF02::1 všichni, FF02::2 všechny routery).
 
@@ -38,7 +38,7 @@ R1# show running-config interface gigabitethernet 0/0/0
 
 ## Ping
 
-Ověření spojení s koncovými zařízeními, funguje pro IPv4 i IPv6 ([[ping]]):
+Ověření spojení s koncovými zařízeními, funguje pro [[IPv4]] i [[IPv6]] ([[ping]]):
 
 ```
 R1# ping 192.168.10.10

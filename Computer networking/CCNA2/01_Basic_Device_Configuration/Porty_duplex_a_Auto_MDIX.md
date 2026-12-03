@@ -11,14 +11,14 @@ Rozcestník [[Basic_Device_Configuration]]. Viz [[duplex]], [[Ethernet]], [[auto
 
 ## Auto-negotiation
 
-- Port umí half- i full-duplex při 10/100 Mb/s, při **1000 Mb/s jen full-duplex**.
+- Port umí half- i [[full-duplex]] při 10/100 Mb/s, při **1000 Mb/s jen full-duplex**.
 - [[auto-negotiation|Auto]] je vhodné, když nevíš, co je na druhé straně.
-- U známých zařízení (servery, switche, routery) je best practice **nastavit ručně** duplex i rychlost.
+- U známých zařízení (servery, switche, routery) je best practice **nastavit ručně** [[duplex]] i rychlost.
 - **Pozor:** nesoulad duplexu/rychlosti = problémy s konektivitou, selhání auto-negotiation vytvoří nesoulad. Při troubleshootingu vždy zkontrolovat duplex a rychlost (viz [[late collision]]).
 
 ## Nastavení portu
 
-Příklad: S1 a S2, F0/1, full-duplex 100 Mb/s.
+Příklad: S1 a S2, F0/1, [[full-duplex]] 100 Mb/s.
 
 ```
 S1# configure terminal
@@ -39,7 +39,7 @@ Totéž na S2.
 S1(config-if)# mdix auto
 ```
 
-- Rychlost i duplex na rozhraní musí být **auto**, jinak to nefunguje.
+- Rychlost i [[duplex]] na rozhraní musí být **auto**, jinak to nefunguje.
 - Na Catalyst **2960 a 3560 je zapnuto defaultně**, na starých 2950 a 3550 **není**.
 
 Kontrola:

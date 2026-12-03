@@ -43,9 +43,9 @@ flowchart LR
     S4 --- PC4["PC4 .10 / ::10"]
 ```
 
-| Síť | IPv4 | IPv6 |
+| Síť | [[IPv4]] | [[IPv6]] |
 |---|---|---|
-| LAN 1 (S1) | `192.168.10.0/24` | `2001:db8:acad:1::/64` |
+| [[LAN]] 1 (S1) | `192.168.10.0/24` | `2001:db8:acad:1::/64` |
 | LAN 2 (S2) | `192.168.11.0/24` | `2001:db8:acad:2::/64` |
 | Spoj R1–R2 (S0/1/0) | `209.165.200.224/30` | `2001:db8:acad:3::/64` |
 | LAN 3 (S3) | `10.1.1.0/24` | `2001:db8:acad:4::/64` |
@@ -65,7 +65,7 @@ Router(config-if)# ipv6 address ipv6-address/prefix-length
 Router(config-if)# no shutdown
 ```
 
-**Příklad G0/0/0 (LAN 1):**
+**Příklad G0/0/0 ([[LAN]] 1):**
 
 ```
 R1(config)# interface gigabitethernet 0/0/0

@@ -8,7 +8,7 @@ Výchozí je správa přes **VLAN 1** (všechny porty jsou ve VLAN 1). Best prac
 
 ## Topologie
 
-- PC1 – S1 (SVI VLAN 99: `172.17.99.11/24`, `2001:db8:acad:99::11/64`) – R1 (`172.17.99.1`, `2001:db8:acad:99::1/64`)
+- PC1 – S1 ([[SVI]] [[VLAN]] 99: `172.17.99.11/24`, `2001:db8:acad:99::11/64`) – R1 (`172.17.99.1`, `2001:db8:acad:99::1/64`)
 
 ## Krok 1 – rozhraní pro správu
 
@@ -23,8 +23,8 @@ S1(config-if)# end
 
 **Pozor:**
 
-- SVI VLAN 99 nebude **up/up**, dokud VLAN 99 neexistuje a není ve VLAN 99 připojené zařízení na portu.
-- U Catalyst 2960 s IOS 15.0 je pro IPv6 nutné `sdm prefer dual-ipv4-and-ipv6 default` a pak **reload** (viz [[dual-stack]]).
+- [[SVI]] [[VLAN]] 99 nebude **up/up**, dokud VLAN 99 neexistuje a není ve VLAN 99 připojené zařízení na portu.
+- U Catalyst 2960 s [[IOS]] 15.0 je pro [[IPv6]] nutné `sdm prefer dual-ipv4-and-ipv6 default` a pak **reload** (viz [[dual-stack]]).
 
 ## Krok 2 – default gateway
 
@@ -35,7 +35,7 @@ S1(config)# end
 S1# copy running-config startup-config
 ```
 
-IPv6 default gateway se **nenastavuje** – switch ji získá z **router advertisement** ([[RA]]). Uložení viz [[running-config]], [[startup-config]], [[Ulozeni_konfiguraci]].
+[[IPv6]] [[default gateway]] se **nenastavuje** – switch ji získá z **[[router]] advertisement** ([[RA]]). Uložení viz [[running-config]], [[startup-config]], [[Ulozeni_konfiguraci]].
 
 ## Krok 3 – ověření
 
@@ -50,4 +50,4 @@ Vlan99        [down/down]
     2001:DB8:ACAD:99::11
 ```
 
-IP adresa na SVI slouží **jen ke vzdálené správě**, switch podle ní nesmí routovat pakety L3. Další krok: [[Telnet_a_SSH]].
+[[IP adresa|IP]] adresa na [[SVI]] slouží **jen ke vzdálené správě**, switch podle ní nesmí routovat pakety L3. Další krok: [[Telnet_a_SSH]].

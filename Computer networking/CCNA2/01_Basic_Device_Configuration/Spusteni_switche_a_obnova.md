@@ -14,14 +14,14 @@ Boot loader hledá IOS podle proměnné **BOOT**. Ručně: `boot system`, kontro
 
 ## Obnova po pádu (boot loader)
 
-Když IOS chybí nebo je poškozený, switch skončí v promptu `switch:`.
+Když [[IOS]] chybí nebo je poškozený, switch skončí v promptu `switch:`.
 
 **Postup:**
 
 - Odpojit napájení, **držet tlačítko Mode**, zapnout, pustit po rozsvícení LED.
 - `help` nebo `?` – seznam příkazů.
 - `set` – ukáže proměnnou BOOT.
-- `flash_init` – inicializace flash, `dir flash:` – soubory.
+- `flash_init` – inicializace [[flash]], `dir flash:` – soubory.
 
 ```
 switch: set
@@ -44,14 +44,14 @@ Boot loader umí: inicializace a formátování flash, instalace nového IOS, zm
 
 ## LED indikátory switche
 
-Catalyst 2960: LED 1–6 vlevo, tlačítko **Mode** (7) přepíná režim LED portů (8): stav, duplex, rychlost, PoE. Podrobně [[LED switche]].
+Catalyst 2960: LED 1–6 vlevo, tlačítko **Mode** (7) přepíná režim LED portů (8): stav, [[duplex]], rychlost, [[PoE]]. Podrobně [[LED switche]].
 
 | LED | Význam |
 |---|---|
 | **[[SYST]]** | napájení a funkce systému: vypnuto = bez napájení, zelená = OK, oranžová = napájení je, ale chyba |
 | **[[RPS]]** | záložní zdroj: vypnuto = není/nepřipojen, zelená = připraven, blikající zelená = nedostupný (napájí jiné zařízení), oranžová = standby/chyba, blikající oranžová = vlastní zdroj switche selhal a napájí RPS |
 | **STAT** | režim stavu portu (výchozí): zelená = režim zvolen |
-| **DUPLX** | režim [[duplex]]: LED portu zelená = full-duplex, zhasnutá = half-duplex |
+| **DUPLX** | režim [[duplex]]: LED portu zelená = [[full-duplex]], zhasnutá = [[half-duplex]] |
 | **SPEED** | režim rychlost: zhasnutá = 10 Mb/s, zelená = 100 Mb/s, blikající zelená = 1000 Mb/s |
 | **[[PoE]]** | režim PoE (jen když je podporováno) |
 

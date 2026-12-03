@@ -4,12 +4,12 @@ CCNA 2 (SRWE), modul 1. Rozcestník poznámek.
 
 ## Obsah
 
-- [[Spusteni_switche_a_obnova]] – boot sekvence, boot loader, LED
-- [[Sprava_switche_SVI]] – SVI, default gateway, ověření
-- [[Porty_duplex_a_Auto_MDIX]] – duplex, rychlost, Auto-MDIX
+- [[Spusteni_switche_a_obnova]] – boot sekvence, [[boot loader]], LED
+- [[Sprava_switche_SVI]] – [[SVI]], [[default gateway]], ověření
+- [[Porty_duplex_a_Auto_MDIX]] – [[duplex]], rychlost, [[Auto-MDIX]]
 - [[Overovani_switche_a_chyby_rozhrani]] – show příkazy, chyby, troubleshooting
-- [[Telnet_a_SSH]] – rozdíl, konfigurace SSH, ověření
-- [[Rozhrani_routeru_dual_stack]] – základ routeru, IPv4 + IPv6 rozhraní, loopback
+- [[Telnet_a_SSH]] – rozdíl, konfigurace [[SSH]], ověření
+- [[Rozhrani_routeru_dual_stack]] – základ routeru, [[IPv4]] + [[IPv6]] rozhraní, [[loopback]]
 - [[Overovani_primo_pripojenych_siti]] – show ip/ipv6 interface brief, route, filtry
 
 ## Navazuje na CCNA1

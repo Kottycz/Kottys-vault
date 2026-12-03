@@ -6,7 +6,7 @@ CCNA 2 (SRWE), modul 2. Navazuje na [[Ethernet_Switching]] z CCNA1.
 
 **Výstup** – Používá se k popisu portu, který rámce použijí při opuštění zařízení.
 
-[[switch|LAN přepínač]] přesměrovává provoz na základě vstupního portu a cílové [[MAC adresa|MAC adresy]] [[Ethernet|ethernetového]] rámce. U LAN přepínače existuje pouze jedna hlavní přepínací tabulka, která popisuje striktní asociaci mezi MAC adresami a [[port|porty]]; proto ethernetový rámec s danou cílovou adresou vždy opouští stejný výstupní port, bez ohledu na vstupní port, do kterého vstupuje.
+[[switch|LAN přepínač]] přesměrovává provoz na základě vstupního portu a cílové [[MAC adresa|MAC adresy]] [[Ethernet|ethernetového]] rámce. U [[LAN]] přepínače existuje pouze jedna hlavní přepínací tabulka, která popisuje striktní asociaci mezi MAC adresami a [[port|porty]]; proto ethernetový rámec s danou cílovou adresou vždy opouští stejný výstupní port, bez ohledu na vstupní port, do kterého vstupuje.
 
 Tato tabulka je uložena v paměti [[CAM]] (Content Addressable Memory), což je speciální typ paměti používaný ve vysokorychlostních vyhledávacích aplikacích. Z tohoto důvodu se tabulka MAC adres někdy nazývá také tabulka CAM.
 
@@ -29,7 +29,7 @@ Ve starších ethernetových segmentech založených na rozbočovačích soupeř
 
 ## Broadcast Domains
 
-Soubor propojených přepínačů tvoří jednu [[broadcast doména|broadcast doménu]]. Broadcast doménu vrstvy 2 může rozdělit pouze zařízení [[Sitova_vrstva|síťové vrstvy]], například [[router]]. Routery se používají k segmentaci broadcast domén, ale segmentují i [[kolizní doména|kolizní doménu]].
+Soubor propojených přepínačů tvoří jednu [[broadcast doména|broadcast doménu]]. Broadcast doménu vrstvy 2 může rozdělit pouze zařízení [[Sitova_vrstva|síťové vrstvy]], například [[router]]. Routery se používají k segmentaci [[broadcast]] domén, ale segmentují i [[kolizní doména|kolizní doménu]].
 
 [[broadcast|Broadcast]] je někdy nezbytné pro počáteční lokalizaci jiných zařízení a síťových služeb, ale také snižuje efektivitu sítě. Šířka pásma sítě se využívá k šíření vysílání. Příliš mnoho broadcastů a vysoká zátěž sítě může vést k přetížení, které zpomaluje výkon sítě. Když jsou dva přepínače propojeny dohromady, doména broadcastů se zvětší.
 
