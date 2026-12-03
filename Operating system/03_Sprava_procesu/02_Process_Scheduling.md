@@ -52,7 +52,7 @@ Dává CPu bound a I/O bound hnde za sebe a to řídí medium-term-sheduler
 
 Ukláda [[PCB]] stavy starého procesu (word) + načtení stavu nového (excel). Je to čistá režie ("pure overhead"). Typická rychlost je pár milisekund, což je pomalé oproti procesoru. Zabirá to čas procesoru přotože nic nedělá. Proto více kontex switchů nechcem.
 
-**Dispatcher** - vyhazuje boudy pryč
+**Dispatcher** - vyhazuje boundy pryč
 
 
 ![[6c9fade4fee92377f108cb2f3ca3222d36175e575a2dc9e56a24d8e0da08025a.png]]
