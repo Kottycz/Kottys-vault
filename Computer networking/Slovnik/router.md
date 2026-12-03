@@ -5,7 +5,7 @@ tags: [slovnik]
 
 # router
 
-**Směrovač** – zařízení síťové vrstvy (OSI 3), které propojuje **různé sítě** a rozhoduje, kudy poslat paket k cíli podle [[IP adresa|IP adresy]].
+**Router** – zařízení síťové vrstvy (OSI 3), které propojuje **různé sítě** a rozhoduje, kudy poslat paket k cíli podle [[IP adresa|IP adresy]].
 
 ---
 

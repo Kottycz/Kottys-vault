@@ -4,7 +4,7 @@ CCNA 2 (SRWE), modul 3, část 2. Viz [[VLAN]], [[VLAN_cast_1]].
 
 ## VLAN Trunks
 
-[[VLAN trunk]] je propojení [[Data_link|vrstvy 2]] mezi dvěma [[switch|přepínači]], které přenáší provoz pro všechny [[VLAN]] (pokud není seznam povolených VLAN omezen ručně nebo dynamicky).
+[[VLAN trunk]] je propojení [[Data_link|vrstvy 2]] mezi dvěma [[switch|switchi]], které přenáší provoz pro všechny [[VLAN]] (pokud není seznam povolených VLAN omezen ručně nebo dynamicky).
 
 [[Command_Structure|Konfiguračních příkazy]]:
 
@@ -32,7 +32,7 @@ show interfaces interface-ID switchport
 
 [[DTP]] může urychlit proces konfigurace pro správce sítě. Rozhraní [[Ethernet|ethernetových]] trunkingových sítí podporují různé režimy trunkingu. Rozhraní lze nastavit na trunking nebo netrunking, nebo na vyjednávání trunkingu se sousedním rozhraním. Vyjednávání trunkingu je spravováno protokolem DTP, který funguje pouze na bázi point-to-point mezi síťovými zařízeními.
 
-DTP spravuje vyjednávání trunku pouze v případě, že je port na sousedním [[switch|přepínači]] nakonfigurován v režimu trunku, který podporuje DTP. Přepínače od jiných dodavatelů DTP nepodporují.
+DTP spravuje vyjednávání trunku pouze v případě, že je port na sousedním [[switch|switchi]] nakonfigurován v režimu trunku, který podporuje DTP. Switche od jiných dodavatelů DTP nepodporují.
 
 [[Command_Structure|Konfiguračních příkazy]]:
 
@@ -41,7 +41,7 @@ switchport mode dynamic auto - povolení dynamického trunkingového protokolu
 
 switchport mode trunk - je vždy zapnutý
 
-switchport mode trunk, switchport nonegotiate - povolit trunking z přepínače Cisco do zařízení, které nepodporuje DTP (nebude generovat rámce DTP)
+switchport mode trunk, switchport nonegotiate - povolit trunking ze switche Cisco do zařízení, které nepodporuje DTP (nebude generovat rámce DTP)
 ```
 
 Viz.tabulka kombinací nastavení pro obě strany.

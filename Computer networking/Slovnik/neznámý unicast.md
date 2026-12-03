@@ -5,7 +5,7 @@ tags: [slovnik]
 
 # neznámý unicast
 
-**Neznámý unicast** – rámec s [[unicast]] cílovou MAC adresou, kterou [[switch|přepínač]] nemá v tabulce. Přepošle ho proto na **všechny porty kromě příchozího**. Příklad: PC pošle rámec na MAC, která se ještě neozvala → switch ho rozešle všude, až cíl odpoví a switch se jeho MAC naučí.
+**Neznámý unicast** – rámec s [[unicast]] cílovou MAC adresou, kterou [[switch]] nemá v tabulce. Přepošle ho proto na **všechny porty kromě příchozího**. Příklad: PC pošle rámec na MAC, která se ještě neozvala → switch ho rozešle všude, až cíl odpoví a switch se jeho MAC naučí.
 
 ---
 

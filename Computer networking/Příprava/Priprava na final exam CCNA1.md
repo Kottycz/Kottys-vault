@@ -198,7 +198,7 @@ Zdroj otázek: [itexamanswers.net – CCNA 1 v7.0 Final Exam](https://itexamansw
 - [ ] test banneru: odejít z privileged EXEC a zmáčknout Enter
   → [[Zakladni_konfigurace_zarizeni#Zprávy v bannerech|Konfigurace zařízení – Bannery]]
 - [ ] `ip default-gateway` na switchi → **vzdálená správa** z jiné sítě
-  → [[Konfigurace_IP_adresovani#Konfigurace virtuálního rozhraní přepínače (SVI)|Konfigurace SVI]] · [[SVI]]
+  → [[Konfigurace_IP_adresovani#Konfigurace virtuálního rozhraní switche (SVI)|Konfigurace SVI]] · [[SVI]]
 - [ ] `show ip interface brief`
   → [[Zakladni_konfigurace_routeru#Ověření konfigurace rozhraní|Konfigurace routeru – Ověření rozhraní]] · [[příkazy show]]
 - [ ] **SSH**: doménové jméno, generovat klíče, `transport input ssh` na vty

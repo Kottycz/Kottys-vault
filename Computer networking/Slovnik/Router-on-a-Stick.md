@@ -5,14 +5,14 @@ tags: [slovnik]
 
 # Router-on-a-Stick
 
-**Router-on-a-Stick** – způsob směrování mezi [[VLAN]], kdy je s přepínačem spojený **jen jeden fyzický kabel** (trunk) a na routeru je pro každou VLAN jedno [[subinterface|podrozhraní]]. Příklad: `G0/0/1.10` pro VLAN 10 a `G0/0/1.20` pro VLAN 20.
+**Router-on-a-Stick** – způsob směrování mezi [[VLAN]], kdy je se switchem spojený **jen jeden fyzický kabel** (trunk) a na routeru je pro každou VLAN jedno [[subinterface|podrozhraní]]. Příklad: `G0/0/1.10` pro VLAN 10 a `G0/0/1.20` pro VLAN 20.
 
 ---
 
 ## Podrobně
 
 - vyžaduje pouze jedno fyzické [[Ethernet|ethernetové]] rozhraní,
-- rozhraní routeru Cisco [[IOS]] je nastavené jako trunk [[802.1Q]] a připojené k trunk portu na přepínači vrstvy 2,
+- rozhraní routeru Cisco [[IOS]] je nastavené jako trunk [[802.1Q]] a připojené k trunk portu na switchi vrstvy 2,
 - tagovaný rámec VLAN přijme podrozhraní **zdrojové VLAN** podle tagu,
 - router paket směruje podle **cílové IP adresy** a odešle ho přes podrozhraní **cílové VLAN** s novým tagem,
 - fyzické rozhraní se aktivuje jednou (`no shutdown`), podrozhraní se konfigurují zvlášť.

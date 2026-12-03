@@ -5,7 +5,7 @@
 - **Uživatelský režim EXEC** – omezené možnosti, užitečný pro základní operace.
 - **Privilegovaný režim EXEC** – pro spuštění konfiguračních příkazů musí správce přistupovat k tomuto režimu.
 - **Režim konfigurace linky** – konfigurace přístupu přes konzoli, [[SSH]], [[Telnet]] nebo AUX.
-- **Režim konfigurace rozhraní** – konfigurace portu [[switch|přepínače]] nebo síťového rozhraní [[router|routeru]].
+- **Režim konfigurace rozhraní** – konfigurace portu [[switch|switche]] nebo síťového rozhraní [[router|routeru]].
 
 Viz [[IOS]].
 

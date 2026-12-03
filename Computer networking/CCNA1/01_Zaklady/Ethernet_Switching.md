@@ -27,7 +27,7 @@ Příklad: [[IEEE]] přiřadilo Ciscu OUI `00-60-2F`. Cisco nakonfiguruje zaří
 
 **[[broadcast|Broadcast]] MAC Address** – přijímán a zpracován každým zařízením v Ethernet [[LAN]].
 - Cílová MAC adresa `FF-FF-FF-FF-FF-FF` (48 jedniček v binární soustavě).
-- Zahltí všechny porty [[switch|přepínače]] kromě příchozího.
+- Zahltí všechny porty [[switch|switche]] kromě příchozího.
 - Není přeposílán [[router|routerem]].
 
 **[[multicast|Multicast]] MAC Address** – přijímán a zpracováván skupinou zařízení patřících do stejné multicastové skupiny.

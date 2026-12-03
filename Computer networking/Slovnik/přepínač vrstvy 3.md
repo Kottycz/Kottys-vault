@@ -1,19 +1,19 @@
 ---
-aliases: [L3 switch, Layer 3 switch, multilayer switch]
+aliases: [switch vrstvy 3, L3 switch, Layer 3 switch, multilayer switch]
 tags: [slovnik]
 ---
 
-# přepínač vrstvy 3
+# switch vrstvy 3
 
-**Přepínač vrstvy 3** (L3 switch) – [[switch]], který umí i **směrovat** mezi sítěmi, takže zvládne [[Inter-VLAN routing]] bez samostatného routeru. Příklad: pro každou VLAN má [[SVI]] s IP adresou.
+**Switch vrstvy 3** (L3 switch) – [[switch]], který umí i **směrovat** mezi sítěmi, takže zvládne [[Inter-VLAN routing]] bez samostatného routeru. Příklad: pro každou VLAN má [[SVI]] s IP adresou.
 
 ---
 
 ## Podrobně
 
 - zařízení vrstvy 3 pro směrování mezi VLAN, vedle [[router|routeru]],
-- třetí možnost směrování mezi VLAN: přepínač vrstvy 3 využívající přepínaná virtuální rozhraní ([[SVI]]),
-- host v jedné VLAN se bez routeru nebo přepínače vrstvy 3 nedostane do jiné VLAN.
+- třetí možnost směrování mezi VLAN: switch vrstvy 3 využívající přepínaná virtuální rozhraní ([[SVI]]),
+- host v jedné VLAN se bez routeru nebo switche vrstvy 3 nedostane do jiné VLAN.
 
 ### Konfigurace SVI pro směrování
 

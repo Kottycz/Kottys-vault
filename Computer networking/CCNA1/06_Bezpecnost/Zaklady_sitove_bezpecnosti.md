@@ -13,7 +13,7 @@ Existují tři hlavní zranitelnosti nebo slabiny: technologické, konfiguračn�
 
 Čtyři třídy fyzických hrozeb jsou následující:
 
-- **Hardwarové hrozby** – Patří sem fyzické poškození serverů, routerů, přepínačů, kabelových rozvodů a pracovních stanic.
+- **Hardwarové hrozby** – Patří sem fyzické poškození serverů, routerů, switchů, kabelových rozvodů a pracovních stanic.
 - **Environmentální hrozby** – Patří sem teplotní extrémy (příliš horko nebo příliš chladno) nebo extrémy vlhkosti (příliš vlhko nebo příliš sucho).
 - **Elektrické hrozby** – Patří sem napěťové špičky, nedostatečné napájecí napětí (výpadky), nepodmíněný výkon (šum) a úplná ztráta výkonu.
 

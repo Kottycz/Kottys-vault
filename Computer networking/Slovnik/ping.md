@@ -46,7 +46,7 @@ Přibližná doba do cíle: min = 11ms, max = 13ms, průměr = 12ms
 
 Kde to selže, tam je problém.
 
-### Užitečné přepínače
+### Užitečné switche
 
 - `ping -t <cíl>` – pinguje donekonečna (Windows), ukončí se Ctrl+C
 - `ping -n 10 <cíl>` – počet paketů (Windows), na Linuxu `-c 10`

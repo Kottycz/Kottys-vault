@@ -5,7 +5,7 @@ tags: [slovnik]
 
 # switch
 
-**Přepínač** – zařízení spojové vrstvy (OSI 2), které propojuje zařízení **v jedné síti** a přeposílá rámce podle [[MAC adresa|MAC adres]].
+**Switch** – zařízení spojové vrstvy (OSI 2), které propojuje zařízení **v jedné síti** a přeposílá rámce podle [[MAC adresa|MAC adres]].
 
 ---
 
@@ -53,7 +53,7 @@ Pro správu switche přes IP se nastavuje virtuální rozhraní [[SVI]].
 | :-- | :-- |
 | nespravovaný | bez konfigurace, jen přeposílá rámce, domácnost |
 | spravovaný | VLAN, STP, port security, SSH, firmy |
-| [[přepínač vrstvy 3]] | navíc směruje mezi VLAN |
+| [[přepínač vrstvy 3|switch vrstvy 3]] | navíc směruje mezi VLAN |
 | PoE switch | napájí telefony, AP, kamery ([[PoE]]) |
 
 ### Výchozí stav Cisco switche

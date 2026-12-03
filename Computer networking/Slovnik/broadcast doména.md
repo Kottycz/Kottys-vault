@@ -11,7 +11,7 @@ tags: [slovnik]
 
 ## Podrobně
 
-- sada propojených přepínačů = **jedna** broadcast doména,
+- sada propojených switchů = **jedna** broadcast doména,
 - propojením dvou switchů se doména **zvětší**,
 - vrstvu 2 rozdělí jen zařízení síťové vrstvy, např. [[router]],
 - moc broadcastů = zbytečně vytížená šířka pásma, přetížení a zpomalení sítě,

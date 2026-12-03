@@ -23,7 +23,7 @@ Zabezpečení privilegovaného přístupu EXEC (viz [[IOS]]):
 enable secret PASSWORD
 ```
 
-**Virtuální terminálové linky (VTY)** umožňují vzdálený přístup přes [[Telnet]] nebo [[SSH]]. Mnoho přepínačů Cisco podporuje až 16 linek VTY, číslovaných 0–15.
+**Virtuální terminálové linky (VTY)** umožňují vzdálený přístup přes [[Telnet]] nebo [[SSH]]. Mnoho switchů Cisco podporuje až 16 linek VTY, číslovaných 0–15.
 
 Zabezpečení linek VTY:
 ```

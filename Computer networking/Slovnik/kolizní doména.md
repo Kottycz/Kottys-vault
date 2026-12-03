@@ -13,7 +13,7 @@ tags: [slovnik]
 
 - typické pro starší sítě s rozbočovači (huby), kde se zařízení přetahovala o sdílené médium,
 - dvě nebo více zařízení vysílá současně → kolize,
-- plně duplexní port přepínače kolizní doménu **eliminuje** ([[full-duplex]]),
+- plně duplexní port switche kolizní doménu **eliminuje** ([[full-duplex]]),
 - [[router]] segmentuje kolizní domény i [[broadcast doména|broadcast domény]].
 
 ### Jak spočítat kolizní domény

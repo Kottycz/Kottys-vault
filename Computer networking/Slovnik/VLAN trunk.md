@@ -5,7 +5,7 @@ tags: [slovnik]
 
 # VLAN trunk
 
-**VLAN trunk** – spoj mezi přepínači, kterým se šíří provoz **všech** [[VLAN]] najednou. Příklad: PC ve VLAN 10 na switchi A mluví s PC ve VLAN 10 na switchi B přes trunk, bez routeru.
+**VLAN trunk** – spoj mezi switchi, kterým se šíří provoz **všech** [[VLAN]] najednou. Příklad: PC ve VLAN 10 na switchi A mluví s PC ve VLAN 10 na switchi B přes trunk, bez routeru.
 
 ---
 

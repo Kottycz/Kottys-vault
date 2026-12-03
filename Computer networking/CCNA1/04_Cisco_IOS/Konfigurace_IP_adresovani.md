@@ -2,9 +2,9 @@
 
 **[[DHCP]]** (Dynamic Host Configuration Protocol) – dynamické přidělování [[IP adresa|IP adres]] (viz [[DORA]]).
 
-## Konfigurace virtuálního rozhraní přepínače (SVI)
+## Konfigurace virtuálního rozhraní switche (SVI)
 
-Pro konfiguraci rozhraní [[SVI]] na [[switch|přepínači]] se použije globální konfigurační příkaz:
+Pro konfiguraci rozhraní [[SVI]] na [[switch|switchi]] se použije globální konfigurační příkaz:
 
 ```
 interface vlan 1

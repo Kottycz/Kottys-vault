@@ -49,7 +49,7 @@ V praxi se mluví oběma – např. "vrstva 3" (podle OSI), ale používají se 
 | :-- | :-- | :-- |
 | 1 fyzická | kabel, hub, opakovač | bity |
 | 2 linková | [[switch]], [[NIC]], [[AP]] | [[MAC adresa]], rámec |
-| 3 síťová | [[router]], [[přepínač vrstvy 3]] | [[IP adresa]], paket |
+| 3 síťová | [[router]], [[přepínač vrstvy 3|switch vrstvy 3]] | [[IP adresa]], paket |
 | 4 transportní | [[firewall]] (stavový) | [[port]], segment |
 | 7 aplikační | proxy, servery | data |
 

@@ -62,6 +62,6 @@ Když se dva routery navzájem posílají paket (chyba v konfiguraci), paket by 
 
 ### TTL a switch
 
-[[switch|Switch]] TTL nemění, pracuje jen s rámci na vrstvě 2. TTL snižuje jen zařízení vrstvy 3 ([[router]], [[přepínač vrstvy 3]]).
+[[switch|Switch]] TTL nemění, pracuje jen s rámci na vrstvě 2. TTL snižuje jen zařízení vrstvy 3 ([[router]], [[přepínač vrstvy 3|switch vrstvy 3]]).
 
 **Souvisí:** [[ping]], [[traceroute]], [[ICMP]], [[router]], [[IPv6]], [[DNS]]

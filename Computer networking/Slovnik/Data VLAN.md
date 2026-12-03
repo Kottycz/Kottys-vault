@@ -41,6 +41,6 @@ Každá data VLAN má vlastní IP podsíť. Je přehledné, když číslo VLAN o
 
 ### Komunikace mezi data VLAN
 
-Zařízení z různých data VLAN spolu bez routeru nemluví. Potřebuješ [[Inter-VLAN routing]] (router nebo [[přepínač vrstvy 3]]).
+Zařízení z různých data VLAN spolu bez routeru nemluví. Potřebuješ [[Inter-VLAN routing]] (router nebo [[přepínač vrstvy 3|switch vrstvy 3]]).
 
 **Souvisí:** [[VLAN]], [[Default VLAN]], [[Management VLAN]], [[Voice VLAN]]

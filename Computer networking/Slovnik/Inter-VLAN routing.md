@@ -11,14 +11,14 @@ tags: [slovnik]
 
 ## Podrobně
 
-- hostitelé v jedné VLAN **nemohou** komunikovat s hostiteli v jiné VLAN, dokud není k dispozici router nebo [[přepínač vrstvy 3]],
+- hostitelé v jedné VLAN **nemohou** komunikovat s hostiteli v jiné VLAN, dokud není k dispozici router nebo [[přepínač vrstvy 3|switch vrstvy 3]],
 - směrování mezi VLAN využívá zařízení **vrstvy 3**,
-- tři možnosti: **1)** tradiční (legacy) směrování mezi VLAN, **2)** [[Router-on-a-Stick]], **3)** přepínač vrstvy 3 s [[SVI]],
+- tři možnosti: **1)** tradiční (legacy) směrování mezi VLAN, **2)** [[Router-on-a-Stick]], **3)** switch vrstvy 3 s [[SVI]],
 - bez VLAN by se broadcast šířil všem zařízením a spotřebovával šířku pásma, VLAN to omezí.
 
 ### Tři způsoby v porovnání
 
-| | Legacy | [[Router-on-a-Stick]] | [[přepínač vrstvy 3]] |
+| | Legacy | [[Router-on-a-Stick]] | [[přepínač vrstvy 3|switch vrstvy 3]] |
 | :-- | :-- | :-- | :-- |
 | fyzických rozhraní routeru | jedno na každou VLAN | jedno pro všechny | žádný router |
 | kabely | mnoho | jeden trunk | žádný |
@@ -40,4 +40,4 @@ Každá VLAN má vlastní fyzický port na routeru, ze switche do routeru vede t
 
 Špatná brána na PC, VLAN chybí na switchi, port do routeru není trunk, chybí `no shutdown` na fyzickém rozhraní routeru, překlep v čísle VLAN u `encapsulation dot1q`.
 
-**Souvisí:** [[VLAN]], [[Router-on-a-Stick]], [[přepínač vrstvy 3]], [[SVI]], [[router]], [[subinterface]]
+**Souvisí:** [[VLAN]], [[Router-on-a-Stick]], [[přepínač vrstvy 3|switch vrstvy 3]], [[SVI]], [[router]], [[subinterface]]

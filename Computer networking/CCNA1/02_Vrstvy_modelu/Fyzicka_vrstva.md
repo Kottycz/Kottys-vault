@@ -28,8 +28,8 @@ Digitální [[šířka pásma]] měří množství dat, které můžou proudit z
 Konektory: zástrčky a zásuvky RJ-45 UTP.
 
 **Přímé a křížené UTP kabely:**
-- **Přímý ethernetový kabel** – nejběžnější typ, propojení hostitel–[[switch|přepínač]], přepínač–[[router]].
-- **Křížený ethernetový kabel** – propojení podobných zařízení (přepínač–přepínač, hostitel–hostitel, router–router). Dnes už spíš zastaralé, protože síťové karty používají [[Auto-MDIX|auto-MDIX]] k automatické detekci typu kabelu.
+- **Přímý ethernetový kabel** – nejběžnější typ, propojení hostitel–[[switch]], switch–[[router]].
+- **Křížený ethernetový kabel** – propojení podobných zařízení (switch–switch, hostitel–hostitel, router–router). Dnes už spíš zastaralé, protože síťové karty používají [[Auto-MDIX|auto-MDIX]] k automatické detekci typu kabelu.
 
 ## Optické kabely
 

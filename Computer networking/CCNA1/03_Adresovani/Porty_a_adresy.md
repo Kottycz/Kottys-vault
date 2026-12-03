@@ -22,6 +22,6 @@ Při volbě média se zvažuje:
 
 Ethernet je dnes nejběžnější technologií lokálních sítí ([[LAN]]).
 
-Přepínače mají jedno nebo více **virtuálních rozhraní [[switch|přepínače]] ([[SVI]])**. Virtuální rozhraní umožňuje vzdáleně spravovat přepínač přes síť pomocí IPv4 a [[IPv6]].
+Switche mají jedno nebo více **virtuálních rozhraní [[switch|switche]] ([[SVI]])**. Virtuální rozhraní umožňuje vzdáleně spravovat switch přes síť pomocí IPv4 a [[IPv6]].
 
-**Poznámka:** Switch vrstvy 2 nepotřebuje IP adresu. IP adresa přiřazená rozhraní SVI slouží jen pro vzdálený přístup k switchi – pro samotné operace přepínače není nezbytná.
+**Poznámka:** Switch vrstvy 2 nepotřebuje IP adresu. IP adresa přiřazená rozhraní SVI slouží jen pro vzdálený přístup ke switchi – pro samotné operace switche není nezbytná.

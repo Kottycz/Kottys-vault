@@ -17,7 +17,7 @@ show cdp neighbor
 
 ### Co dělá
 
-Protože CDP pracuje na **vrstvě datového spojení** (2), mohou se dvě nebo více síťových zařízení Cisco – například [[router|směrovače]] – o sobě **dozvědět, i když nebylo navázáno připojení na 3. vrstvě**. K tomu nepotřebují ani [[IP adresa|IP adresy]].
+Protože CDP pracuje na **vrstvě datového spojení** (2), mohou se dvě nebo více síťových zařízení Cisco – například [[router|routery]] – o sobě **dozvědět, i když nebylo navázáno připojení na 3. vrstvě**. K tomu nepotřebují ani [[IP adresa|IP adresy]].
 
 Podporuje i zařízení s různými protokoly síťové vrstvy.
 

@@ -61,7 +61,7 @@ Tři časy = tři měření pro každý hop (kvůli přesnosti).
 
 Proto může tracert na Windows projít a traceroute z Linuxu ne (nebo naopak) – firewall někde propouští jen jeden typ.
 
-### Užitečné přepínače (Windows)
+### Užitečné switche (Windows)
 
 - `tracert -d 8.8.8.8` – nepřekládá IP na jména, je mnohem rychlejší,
 - `tracert -h 15` – maximálně 15 skoků,

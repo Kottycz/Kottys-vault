@@ -61,7 +61,7 @@ Vlan99    192.168.99.11  YES manual up                    up
 
 ### SVI na L3 switchi
 
-Na [[přepínač vrstvy 3|přepínači vrstvy 3]] s `ip routing` slouží SVI jako **brána** pro VLAN a switch mezi nimi směruje. Na L2 switchi slouží SVI jen ke **správě**.
+Na [[přepínač vrstvy 3|switchi vrstvy 3]] s `ip routing` slouží SVI jako **brána** pro VLAN a switch mezi nimi směruje. Na L2 switchi slouží SVI jen ke **správě**.
 
 ### Kolik SVI
 

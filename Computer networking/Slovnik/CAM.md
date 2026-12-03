@@ -5,7 +5,7 @@ tags: [slovnik]
 
 # CAM
 
-**CAM** (Content Addressable Memory) – rychlá paměť v [[switch|přepínači]], kde je uložená **tabulka MAC adres** (která [[MAC adresa]] je na kterém portu). Příklad: PC s MAC `AA:BB:..` je na portu Fa0/3 → rámec pro něj jde jen ven z Fa0/3.
+**CAM** (Content Addressable Memory) – rychlá paměť ve [[switch|switchi]], kde je uložená **tabulka MAC adres** (která [[MAC adresa]] je na kterém portu). Příklad: PC s MAC `AA:BB:..` je na portu Fa0/3 → rámec pro něj jde jen ven z Fa0/3.
 
 ---
 

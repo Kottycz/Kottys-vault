@@ -13,7 +13,7 @@ Stejně jako velké sítě, i malé sítě vyžadují **plánování a návrh** 
 
 | Hledisko | Co to znamená |
 | :-- | :-- |
-| **Náklady** | Cena [[switch\|přepínače]] nebo [[router\|routeru]] je určena jeho kapacitou a funkcemi. To zahrnuje počet a typy dostupných portů a rychlost propojovací desky. |
+| **Náklady** | Cena [[switch\|switche]] nebo [[router\|routeru]] je určena jeho kapacitou a funkcemi. To zahrnuje počet a typy dostupných portů a rychlost propojovací desky. |
 | **Rychlost a typy portů/rozhraní** | I když je to dražší, výběr zařízení vrstvy 2, která zvládnou vyšší rychlosti, umožňuje síť vyvíjet se **bez nutnosti výměny centrálních zařízení**. |
 | **Rozšiřitelnost** | Síťová zařízení jsou k dispozici v **pevné** a **modulární** fyzické konfiguraci. Zařízení s pevnou konfigurací mají specifický počet a typ portů nebo rozhraní a nelze je rozšiřovat – viz [[modulární zařízení]]. |
 | **Funkce a služby operačního systému** | Zařízení nabízejí různé funkce a služby operačního systému (u Cisco viz [[IOS]]). |
@@ -113,7 +113,7 @@ show version
 
 Existuje několik dalších užitečných příkazů pro IOS. [[CDP]] (Cisco Discovery Protocol) je **proprietární protokol** společnosti Cisco, který běží na **vrstvě datového spojení**.
 
-- Protože CDP pracuje na vrstvě datového spojení, dvě nebo více síťových zařízení Cisco (například [[router|směrovače]]), která podporují různé protokoly síťové vrstvy, se o sobě mohou dozvědět, **i když nebylo navázáno připojení na 3. vrstvě**.
+- Protože CDP pracuje na vrstvě datového spojení, dvě nebo více síťových zařízení Cisco (například [[router|routery]]), která podporují různé protokoly síťové vrstvy, se o sobě mohou dozvědět, **i když nebylo navázáno připojení na 3. vrstvě**.
 
 ```
 show cdp neighbor
