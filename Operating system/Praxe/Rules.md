@@ -43,3 +43,7 @@ Komunikace mezi virtály od sousedů.
 - [[02_DHCP|Modul 02 – DHCP]]
 - [[03_DNS|Modul 03 – DNS]]
 - [[04_Active_Directory|Modul 04 – Active Directory]]
+
+## Videa
+
+- [[MSFT WebCast – Windows Server 2022]]

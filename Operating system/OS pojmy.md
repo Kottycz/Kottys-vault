@@ -66,3 +66,7 @@ Přehled pojmů ve Slovníku, roztříděný podle témat.
 - **02 DHCP:** [[02a_DHCP_teorie]]
 - **03 DNS:** [[03a_DNS_obecne]], [[03b_DNS_na_radici]]
 - **04 Active Directory:** [[04a_Navrh_OU]], [[04b_Skupiny_a_AGDLP]], [[04c_Ucty_a_pripojeni_PC]]
+
+## Videa
+
+- [[MSFT WebCast – Windows Server 2022]]
