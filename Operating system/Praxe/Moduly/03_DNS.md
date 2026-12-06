@@ -198,6 +198,8 @@ Na PC1 konec `03_check_PC1-WIN.bat`.
 > nslookup ftp.kotrba.cyberschool.internal 192.168.16.10
 > ```
 
+**Další:** [[04_Active_Directory|Modul 04 – Active Directory]]
+
 ---
 
 **Teorie:** [[03a_DNS_obecne]] · [[03b_DNS_na_radici]]

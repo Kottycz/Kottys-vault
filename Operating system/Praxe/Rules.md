@@ -42,3 +42,4 @@ Komunikace mezi virtály od sousedů.
 - [[01_AD_DS|Modul 01 – Active Directory]]
 - [[02_DHCP|Modul 02 – DHCP]]
 - [[03_DNS|Modul 03 – DNS]]
+- [[04_Active_Directory|Modul 04 – Active Directory]]

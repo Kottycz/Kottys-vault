@@ -54,10 +54,10 @@ Přehled pojmů ve Slovníku, roztříděný podle témat.
 - příprava: [[VM]], [[hypervizor]], [[snapshot]], [[Server Core]], [[MMC]], [[KMS]], [[LAB KEY]], [[CAL]], [[OOBE]]
 - identita a čas: [[FQDN]], [[NetBIOS]], [[UTC]], [[NTP]], [[Kerberos]], [[MFA]]
 - doména: [[AD DS]], [[SAM]], [[řadič domény]], [[FSMO]], [[Global Catalog]], [[RODC]], [[USN rollback]], [[NTDS.dit]], [[SYSVOL]], [[Netlogon]]
-- objekty: [[OU]], [[ADUC]], [[GPO]], [[DN]], [[UPN]], [[SID]], [[ACL]], [[AGDLP]], [[kočovný profil]], [[secure channel]]
+- objekty: [[OU]], [[ADUC]], [[GPO]], [[DN]], [[UPN]], [[SID]], [[ACL]], [[AGDLP]], [[kočovný profil]], [[secure channel]], [[NTFS]], [[skryté sdílení]]
 - DHCP: [[DHCP scope]], [[lease]], [[APIPA]], [[rogue DHCP]], [[DHCP relay]]
 - DNS: [[DNS záznam]], [[reverzní DNS]], [[SRV záznam]], [[DNS přípona]], [[DNS TTL]], [[TLD]], [[ICANN]], [[forwarder]], [[zone transfer]], [[scavenging]], [[mDNS]], [[NXDOMAIN]], [[DNSSEC]], [[DoH]], [[CA]], [[SPF-DKIM-DMARC]]
-- moduly: [[00_Priprava_OS]], [[01_AD_DS]], [[02_DHCP]], [[03_DNS]]
+- moduly: [[00_Priprava_OS]], [[01_AD_DS]], [[02_DHCP]], [[03_DNS]], [[04_Active_Directory]]
 
 ### Teorie k modulům
 
