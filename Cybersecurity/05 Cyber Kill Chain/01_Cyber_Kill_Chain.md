@@ -1,3 +1,4 @@
+
 # Cyber Kill Chain
 
 TryHackMe: **FGP-CYBER KILL CHAIN**. Rámec **[[Cyber Kill Chain]]** popisuje **7 fází**, kterými útočník prochází od průzkumu až po splnění cíle. Kdo pozná fázi útoku, může ho v ní zastavit.
