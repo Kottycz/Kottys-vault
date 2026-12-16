@@ -100,58 +100,7 @@ Používají se pro systém jako celek i pro jeho části (jádro, vrstvy v jád
 
 ![[fba5ffd0d5c60f803acd8e23d938bd2bf80316df154a54c4cecd7c175f9a31b2.png]]
 
-##### MACH
 
-![[8e1bf37924d04cb1b6a6c1dc6dd37914895c040c5bdc60848bcd6ad84cacf8df.jpg]]
-
-##### HURD
-
-![[2376707942dad8c18d26f0f01b09dfb853a353c58f4e34e3a99afeee2a3871a2.png]]
-
-- https://www.gnu.org/software/hurd/
-
-##### OS X
-
-![[6df8bc3fc3c2887ebd6feedff10dc94ac4f39e96f591ae68bd0f07b870b3dc95.gif]]
-
-###### OS X DETAILNĚJI
-
-![[61ba59654d93358a6531fe3b580abbfb28b277790157378d29b77d9c88758e44.svg]]
-
-#### VRSTVENÁ/HIERARCHICKÁ
-
-- části systému jsou ve **vrstvách**; každá využívá jen služeb **nižší** vrstvy a mluví jen se sousedními
-- staví se zevnitř ven → vnitřní (nejdůležitější) vrstvy jsou nejlépe otestované
-- známe ze sítí (ISO/OSI, TCP/IP); u OS takhle vypadá systém jako celek: ==VRSTVA JÁDRA== a ==UŽIVATELSKÁ VRSTVA==
-
-![[336722f12d976223721595688249346fd0f2af494c432b115dcdd4d1e5495403.png]]
-
-#### MODULÁRNÍ
-
-- jádro dává **základní služby** (procesy, paměť, výjimky, přerušení), zbytek se nahrává ==dynamicky== při startu nebo při prvním použití
-- tak se načítají souborové systémy, ovladače, síťové protokoly – bez překompilování jádra
-- potřebuje přesně definované jednotné rozhraní modulů (i pro moduly, které vznikly po jádru)
-- **výhoda oproti mikrokernelu:** moduly jsou **součástí jádra** → komunikují přímo, ne přes zprávy
-- používají **SOLARIS, LINUX, MAC OS X, WINDOWS**
-
-![[96f61bd631f92fe473edb29c022d26110cb020b283705683042f4dedcc8c79ab.png]]
-
-#### HYBRIDNÍ
-
-V praxi skoro žádný OS nemá jednu čistou strukturu – **kombinují se přístupy** kvůli výkonu, bezpečnosti a použitelnosti.
-
-- **LINUX** a **Solaris** – monolitické (jeden adresový prostor, výkon) a zároveň modulární
-- **Windows** – hlavně monolitické (výkon), ale s prvky mikrokernelu (podsystémy v uživatelském režimu) a s dynamickými moduly jádra
-
-![[434b903d4fae000fff60782340b6ae74476742f793cd8725985c423b068559ae.png]]
-
-##### WINDOWS S NT JÁDREM
-
-![[3f54fb54a230b50c1ee0b6af61be5ce8119b2bd950701c9e440d138494f8a9c6.png]]
-
-##### GNU/LINUX
-
-![[a60c2df2756acd3c915c9b76efcb81261fdcb21224856c6cb650f051a0689565.png]]
 
 #### POROVNÁNÍ MONOLITIC-MICROKERNEL-HYBRID
 
