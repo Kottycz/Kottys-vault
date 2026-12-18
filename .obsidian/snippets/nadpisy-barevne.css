@@ -4,7 +4,7 @@
 body {
   --nh1: #e08a5c;  /* H1 terakota */
   --nh2: #5fb3b3;  /* H2 petrolejová */
-  --nh3: #a9c46c;  /* H3 olivová */
+  --nh3: #e8e6e3;  /* H3 bílá (tmavý režim) */
   --nh4: #c39bd3;  /* H4 švestková */
   --nh5: #e3b35c;  /* H5 okrová */
   --nh6: #a89f97;  /* H6 teplá šedá */
@@ -12,7 +12,7 @@ body {
 body.theme-light {
   --nh1: #9a3d1c;  /* H1 terakota */
   --nh2: #2c6e72;  /* H2 petrolejová */
-  --nh3: #5f7424;  /* H3 olivová */
+  --nh3: #1a1a1a;  /* H3 černá */
   --nh4: #7a4a8c;  /* H4 švestková */
   --nh5: #a26d12;  /* H5 okrová */
   --nh6: #6e6259;  /* H6 teplá šedá */
