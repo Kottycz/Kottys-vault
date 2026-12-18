@@ -85,4 +85,4 @@ Na portech s PortFast se zapíná **BPDU Guard**: když na port přijde BPDU (n�
 
 `show spanning-tree` – kdo je root, role a stav portů.
 
-**Souvisí:** [[switch]], [[broadcast]], [[VLAN]], [[STP kabel]]
+**Souvisí:** [[switch]], [[broadcast]], [[VLAN]], [[STP kabel]], [[STA]], [[root bridge]], [[smyčka vrstvy 2]], [[broadcast storm]], [[STP_Concepts_cast_1]]

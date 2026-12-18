@@ -29,7 +29,7 @@ Přehled pojmů ve Slovníku, roztříděný podle témat.
 
 - [[ARP]], [[NDP]] ([[RS]], [[RA]], [[NS]], [[NA]], [[DAD]])
 - [[LLC]], [[MAC podvrstva]], [[FCS]], [[CRC]], [[SFD]], [[EtherType]]
-- [[VLAN]], [[STP protokol]]
+- [[VLAN]], [[STP protokol]], [[STA]], [[root bridge]], [[smyčka vrstvy 2]], [[broadcast storm]]
 
 ## Adresování
 

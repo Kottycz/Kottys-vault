@@ -8,6 +8,8 @@
 - **[[výpověď]]** – realizace modelu věty v konkrétní komunikační situaci (<u style="text-decoration-color: blue">Babička</u> <span style="text-decoration: underline wavy red">peče</span> bábovku.)
 - **[[valence]]** – schopnost slov vázat na sebe další slova (míchat – kdo míchá? co míchá? – <u style="text-decoration-color: blue">Petr</u> <span style="text-decoration: underline wavy red">míchá</span> kávu.)
 
+---
+
 ## Druhy vět
 
 - **[[věta|Věta jednočlenná]]** – má pouze [[přísudek]], [[podmět]] (TO, ONO) není
@@ -27,6 +29,8 @@
   - citoslovce: Pšt!
 
 Předložka, spojka, částice a citoslovce se neurčuje jako samostatný větný člen!
+
+---
 
 ## Základní větné členy
 
@@ -61,6 +65,8 @@ Předložka, spojka, částice a citoslovce se neurčuje jako samostatný větn�
 - **slovesný jednoduchý** – vyjádřený slovesem, může se objevit [[pronomen|zájmeno]] se, si (<u style="text-decoration-color: blue">Maminka</u> <span style="text-decoration: underline wavy red">pekla</span> koláčky. <u style="text-decoration-color: blue">Katka</u> <span style="text-decoration: underline wavy red">si češe</span> vlasy.)
 - **slovesný složený** – fázové nebo způsobové sloveso + sloveso v infinitivu (<u style="text-decoration-color: blue">Petr</u> <span style="text-decoration: underline wavy red">přestával dýchat</span>.)
 
+---
+
 ## Rozvíjející větné členy
 
 ### Přívlastek (Pk)
@@ -92,10 +98,13 @@ Předložka, spojka, částice a citoslovce se neurčuje jako samostatný větn�
 
 [[doplněk|Doplněk]]: ptáme se **jak (jméno + sloveso)?**; závisí na **dvou** větných členech! (<u style="text-decoration-color: blue">Děvčata</u> <span style="text-decoration: underline wavy red">tančila</span> bosa. – Jak <u style="text-decoration-color: blue">děvčata</u> <span style="text-decoration: underline wavy red">tančila</span>?)
 
+---
 
 ## Přístavek
 
 - **[[přístavek|Přístavek]]** – opakované označení téže skutečnosti, odděluje se čárkami (<u style="text-decoration-color: blue">Karel IV.</u>, otec vlasti, <span style="text-decoration: underline wavy red">založil</span> Karlovu univerzitu.)
+
+---
 
 ## Přívlastek volný a těsný
 
@@ -103,11 +112,17 @@ Předložka, spojka, částice a citoslovce se neurčuje jako samostatný větn�
 - **[[přívlastek|Přívlastek]] volný** – bohatě rozvitý přívlastek, jehož základem je přídavné jméno; můžeme jej z věty vypustit, aniž by se změnil její smysl; oddělen z obou stran čárkami (<u style="text-decoration-color: blue">Noviny</u>, **dodávané i do našich schránek**, <span style="text-decoration: underline wavy red">se tisknou</span> během noci.)
 - **[[přívlastek|Přívlastek]] těsný** – bohatě rozvitý přívlastek, jehož základem je přídavné jméno; nemůžeme ho z věty vypustit, protože by se její smysl změnil (<u style="text-decoration-color: blue">Studenti</u> **dosahující vynikajících výsledků** <span style="text-decoration: underline wavy red">bývají</span> na naší škole <span style="text-decoration: underline wavy red">odměněni</span>.)
 
+<<<<<<< HEAD
 
 
 
 
 # Souvětí
+=======
+---
+
+## Souvětí
+>>>>>>> origin/main
 
 [[souvětí]] = spojení **dvou a více vět** (každá má vlastní [[přísudek]]). Dvě základní skupiny:
 
@@ -188,5 +203,76 @@ VV nahrazuje nějaký **větný člen**, takže se na ni ptáme stejnou otázkou
 
 > [!info] Smíšené souvětí
 > Má-li souvětí **aspoň 2 VH**, je souřadné, i když obsahuje i VV. Př. *Pršelo, ale protože jsme měli deštníky, šli jsme ven.* (2 VH: *Pršelo*, *šli jsme ven* + 1 VV příčinná)
+
+---
+
+## Odchylky od pravidelné větné skladby
+
+### 1) Samostatný větný člen
+
+- **[[samostatný větný člen|Zdůraznění]]** výrazu docílíme jeho **vysunutím na začátek nebo na konec věty**
+- využívají se **odkazovací slova**, vysunutý člen se **odděluje čárkou**
+
+Dluhy, <u style="text-decoration-color: blue">to</u> <span style="text-decoration: underline wavy red">je</span> pro mě <span style="text-decoration: underline wavy red">problém</span>.
+
+### 2) Osamostatněný větný člen
+
+- pro **zdůraznění, upřesnění nebo doplnění** můžeme výraz posunout **až za větu**, jako samostatné jádro výpovědi
+- odděluje se **koncovým znaménkem** (. ! ?)
+
+<span style="text-decoration: underline wavy red">Půjde</span> do kina. S přítelkyní.
+
+> [!tip] Samostatný × osamostatněný
+> - **samostatný** zůstává ve větě, oddělený **čárkou** a ve větě na něj ukazuje odkazovací slovo (*Dluhy, **to** je…*)
+> - **osamostatněný** je za větou jako zvláštní „věta“, oddělený **tečkou** (*…do kina. S přítelkyní.*)
+
+### 3) Elipsa / výpustka
+
+- **[[elipsa|Nevyjádření]]** toho, co jednoznačně vyplývá z **kontextu** nebo ze **situace**
+- vypuštěním se **zrychlí spád děje** a slova se zbytečně neopakují
+
+Dobře. (<span style="text-decoration: underline wavy red">Měli jsme se</span> dobře.)
+<span style="text-decoration: underline wavy red">Ptal jsem se</span> ho dvakrát, ale <u style="text-decoration-color: blue">on</u> nic. (<span style="text-decoration: underline wavy red">neřekl</span>)
+
+### 4) Vsuvka
+
+- **[[vsuvka|Vsuvky]]** jsou části textu, které byly do textu vsunuty jako **vedlejší informace**
+- vsuvky **rozvité** oddělujeme zpravidla **čárkami**, **ustálené výrazy** (jednoslovné – myslím, tuším, prosím, doufám) čárkami obvykle **neoddělujeme**, když oddělíme, chyba to není
+- vsuvka a věta, do níž je vsuvka vložena, spolu **netvoří souvětí**
+
+<span style="text-decoration: underline wavy red">Byl jsem</span>, upřímně řečeno, <span style="text-decoration: underline wavy red">rád</span>.
+
+### 5) Oslovení (5. pád)
+
+- **[[oslovení|Oslovení]]** v textu oddělujeme **čárkami**
+
+Honzo, <span style="text-decoration: underline wavy red">vrať se</span> včas!
+
+### 6) Citoslovce
+
+- v textu oddělujeme **čárkami**
+
+Hurá, vrchol <span style="text-decoration: underline wavy red">jsme zdolali</span>.
+
+### 7) Neukončená výpověď
+
+- **[[neukončená výpověď|Neukončená výpověď]]** se objevuje, když je mluvčí **přerušen** příjemcem; když **neví, co říct**; dává prostor **příjemcově fantazii**
+- **tři tečky** (…)
+
+A pak už jen…
+Paní Bezová, co <span style="text-decoration: underline wavy red">si myslíte</span> o… Ledová, <span style="text-decoration: underline wavy red">jmenuji se</span> Ledová!
+
+### 8) Přitakací částice
+
+- v textu oddělujeme **čárkou**
+
+No, a tady to <span style="text-decoration: underline wavy red">máte</span>!
+Hmm, <u style="text-decoration-color: blue">to</u> <span style="text-decoration: underline wavy red">je složité</span>.
+Ano, přesně takhle <span style="text-decoration: underline wavy red">jsem</span> to <span style="text-decoration: underline wavy red">myslel</span>.
+
+> [!info] Co se čárkou odděluje vždy
+> **oslovení**, **citoslovce**, **přitakací částice** a **samostatný větný člen**. Nejsou to větné členy, proto se u nich větný člen neurčuje.
+
+---
 
 Cvičení: [[Syntax_cviceni]]

@@ -75,3 +75,5 @@ Pointa: provoz mezi dvěma [[VLAN]] musí **až na router a zpátky po stejném 
 **Souvisí:** [[Inter-VLAN routing]], [[Router-on-a-Stick]], [[subinterface]], [[přepínač vrstvy 3|switch vrstvy 3]], [[SVI]], [[VLAN]], [[VLAN trunk]], [[802.1Q]], [[nativní VLAN]], [[router]], [[směrovací tabulka]], [[příkazy show]], [[default gateway]], [[Sprava_switche_SVI]]
 
 **Předchozí:** [[VLAN_cast_2]]
+
+**Další:** [[STP_Concepts_cast_1]]
