@@ -31,7 +31,7 @@ Proces během své existence prochází různými plánovacími frontami – vyb
 
 - Vybírá, který proces se spustí na CPU jako další
 - Volá se **velmi často** (desítky až stovky milisekund) – musí být rychlý
-- **Řadí procesy v ready queque**
+- **Řadí procesy v ready queue**
 
 Kdyby výběr trval 10 ms a proces pak běžel 100 ms, plánování by "zabralo" 10/(100+10) ≈ 9 % výkonu CPU zbytečně.
 
