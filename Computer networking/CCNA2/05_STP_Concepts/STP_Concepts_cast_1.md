@@ -5,7 +5,6 @@ aliases: [STP Concepts 1, STP koncepty 1]
 # STP Concepts 
 
 
-
 CCNA 2 (SRWE), modul 5, část 1. Navazuje na [[Inter_VLAN_Routing_cast_1]]. Viz [[STP protokol]].
 
 - Dobře navržená síť **2. vrstvy** bude mít **redundantní [[switch|switche]] a cesty**, aby se zajistilo, že pokud jeden switch selže, bude k dispozici jiná cesta k jinému switchi pro předávání dat.
@@ -16,8 +15,10 @@ Ethernetové lokální sítě ([[LAN]]) vyžadují **topologii bez smyček** s *
 
 Protokol **[[STP protokol|Spanning Tree Protocol (STP)]]** je navržen speciálně k **eliminaci smyček vrstvy 2** ve vaší síti.
 
-## Redundance a smyčky
 
+
+
+## Redundance a smyčky
 
 
 - [[redundance|Redundance]] cest poskytuje více síťových služeb tím, že eliminuje možnost selhání z jediného bodu.
@@ -28,16 +29,20 @@ Protokol **[[STP protokol|Spanning Tree Protocol (STP)]]** je navržen speciáln
 
 Spanning tree je na switchích Cisco **ve výchozím nastavení povolen**, aby se zabránilo vzniku smyček na 2. vrstvě.
 
-## Spanning Tree Algorithm
 
+
+
+## Spanning Tree Algorithm
 
 
 **Spanning Tree Algorithm** – algoritmus spanning tree (**[[STA]]**) vytváří topologii bez smyček výběrem jednoho **[[root bridge|kořenového mostu]]**, kde všechny ostatní switche určují jednu **nejlevnější cestu**.
 
 ![[sta-scenario-topology.png|500]]
 
-### Algoritmus
 
+
+
+### Algoritmus
 
 
 1. Výběr **"[[root bridge|Root bridge]]"** (bridge = switch)
@@ -53,8 +58,10 @@ Spanning tree je na switchích Cisco **ve výchozím nastavení povolen**, aby s
 
 Laboratorní úloha ala video 5.1.8
 
-## Související
 
+
+
+## Související
 
 
 [[STP protokol]] · [[STA]] · [[root bridge]] · [[smyčka vrstvy 2]] · [[broadcast storm]] · [[redundance]] · [[single point of failure]] · [[switch]] · [[broadcast]] · [[Koncepty_prepinani]] · [[Jeremy's IT Lab – CCNA|videa Day 20–22]]
