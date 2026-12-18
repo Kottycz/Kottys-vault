@@ -2,20 +2,20 @@
    Platí v náhledu (reading) i při psaní (live preview / source). */
 
 body {
-  --nh1: #6aa8e8;  /* H1 modrá */
-  --nh2: #e0a05a;  /* H2 oranžová */
-  --nh3: #7fc28a;  /* H3 zelená */
-  --nh4: #b39ddb;  /* H4 fialová */
-  --nh5: #d9c56b;  /* H5 žlutá */
-  --nh6: #9aa5b1;  /* H6 šedá */
+  --nh1: #e08a5c;  /* H1 terakota */
+  --nh2: #5fb3b3;  /* H2 petrolejová */
+  --nh3: #a9c46c;  /* H3 olivová */
+  --nh4: #c39bd3;  /* H4 švestková */
+  --nh5: #e3b35c;  /* H5 okrová */
+  --nh6: #a89f97;  /* H6 teplá šedá */
 }
 body.theme-light {
-  --nh1: #1f5fa8;
-  --nh2: #b8651a;
-  --nh3: #2f7d3f;
-  --nh4: #6b4fa8;
-  --nh5: #8a7400;
-  --nh6: #5c6670;
+  --nh1: #9a3d1c;  /* H1 terakota */
+  --nh2: #2c6e72;  /* H2 petrolejová */
+  --nh3: #5f7424;  /* H3 olivová */
+  --nh4: #7a4a8c;  /* H4 švestková */
+  --nh5: #a26d12;  /* H5 okrová */
+  --nh6: #6e6259;  /* H6 teplá šedá */
 }
 
 body:is(.theme-dark,.theme-light) .markdown-rendered h1, body:is(.theme-dark,.theme-light) .HyperMD-header-1, body:is(.theme-dark,.theme-light) .cm-header-1 { color: var(--nh1) !important; }
