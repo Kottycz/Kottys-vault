@@ -36,3 +36,13 @@ body:is(.theme-dark,.theme-light) .markdown-rendered h1 { border-bottom: 2px sol
 body:is(.theme-dark,.theme-light) .markdown-rendered h2 { border-left: 4px solid var(--nh2); padding-left: 10px; }
 body:is(.theme-dark,.theme-light) .HyperMD-header-2 { border-left: 4px solid var(--nh2); padding-left: 10px !important; }
 
+
+/* pojistka: přepíše i proměnné motivu Primary / Style Settings */
+body.theme-light, body.theme-dark, body.css-settings-manager {
+  --h1-color: var(--nh1) !important;
+  --h2-color: var(--nh2) !important;
+  --h3-color: var(--nh3) !important;
+  --h4-color: var(--nh4) !important;
+  --h5-color: var(--nh5) !important;
+  --h6-color: var(--nh6) !important;
+}

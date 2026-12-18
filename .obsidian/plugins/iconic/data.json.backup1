@@ -41,6 +41,10 @@
       "icon": "lucide-circle-alert",
       "color": "red"
     },
+    "Operating system/03_Sprava_procesu/05_Process_Synchronisation.md": {
+      "icon": "lucide-alert-circle",
+      "color": "red"
+    },
     "Operating system/03_Sprava_procesu/06_CPU_Scheduling.md": {
       "color": "red",
       "icon": "lucide-circle-alert"

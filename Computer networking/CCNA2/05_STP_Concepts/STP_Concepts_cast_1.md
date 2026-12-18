@@ -2,7 +2,7 @@
 aliases: [STP Concepts 1, STP koncepty 1]
 ---
 
-# STP Concepts #1
+# STP Concepts 
 
 CCNA 2 (SRWE), modul 5, část 1. Navazuje na [[Inter_VLAN_Routing_cast_1]]. Viz [[STP protokol]].
 
