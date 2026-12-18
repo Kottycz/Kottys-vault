@@ -46,3 +46,6 @@ body.theme-light, body.theme-dark, body.css-settings-manager {
   --h5-color: var(--nh5) !important;
   --h6-color: var(--nh6) !important;
 }
+
+/* víc místa pod nadpisy (v režimu čtení se prázdné řádky slučují, tohle to dorovná) */
+body:is(.theme-dark,.theme-light) .markdown-rendered :is(h1,h2,h3,h4,h5,h6) { margin-bottom: 1.2em !important; }
