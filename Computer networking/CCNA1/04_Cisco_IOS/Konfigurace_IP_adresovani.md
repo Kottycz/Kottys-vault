@@ -11,3 +11,10 @@ interface vlan 1
 ```
 
 [[VLAN]] 1 není skutečné fyzické rozhraní, ale virtuální.
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/dhcp-svi.html" width="100%" height="720" style="border:none"></iframe>

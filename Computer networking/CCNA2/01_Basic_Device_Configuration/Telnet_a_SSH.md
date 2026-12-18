@@ -94,4 +94,11 @@ Connection Version Mode Encryption Hmac       State            Username
 0          2.0     OUT  aes256-cbc hmac-sha1  Session started  admin
 ```
 
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/telnet-ssh.html" width="100%" height="720" style="border:none"></iframe>
+
 Související: [[Zakladni_konfigurace_zarizeni]] (hesla, [[VTY]] v CCNA1), [[banner MOTD]]

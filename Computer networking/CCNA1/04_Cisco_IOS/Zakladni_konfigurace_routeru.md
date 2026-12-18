@@ -75,3 +75,10 @@ Zadává se [[IP adresa]] s [[maska podsítě|maskou podsítě]] ([[IPv4]]) nebo
 ## Ověření konfigurace rozhraní
 
 Nejužitečnější příkazy: `show ip interface brief` a `show ipv6 interface brief`.
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/zakladni-konfigurace-routeru.html" width="100%" height="720" style="border:none"></iframe>

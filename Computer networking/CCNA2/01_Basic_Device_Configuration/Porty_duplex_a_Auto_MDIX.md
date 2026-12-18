@@ -49,4 +49,11 @@ S1# show controllers ethernet-controller fa0/1 phy | include MDIX
 Auto-MDIX   : On   [AdminState=1   Flags=0x00052248]
 ```
 
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/duplex-auto-mdix.html" width="100%" height="720" style="border:none"></iframe>
+
 Související: [[LED switche]] (LED DUPLX a SPEED), [[Overovani_switche_a_chyby_rozhrani]]

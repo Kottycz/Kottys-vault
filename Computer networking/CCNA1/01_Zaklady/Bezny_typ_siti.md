@@ -25,3 +25,10 @@ Nikdo internet nevlastní.
 ## Intranety a extranety
 
 **Intranet** – soukromé připojení sítí LAN a WAN, které patří organizaci. Navržen tak, aby k němu měli přístup pouze členové organizace, zaměstnanci nebo jiné osoby s oprávněním.
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/bezny-typ-siti.html" width="100%" height="720" style="border:none"></iframe>

@@ -109,3 +109,10 @@ R1(config-if)# no shutdown
 ```
 
 Další krok: [[Overovani_primo_pripojenych_siti]].
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/dual-stack.html" width="100%" height="720" style="border:none"></iframe>

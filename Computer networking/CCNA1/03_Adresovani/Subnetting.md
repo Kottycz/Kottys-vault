@@ -44,4 +44,11 @@ Pro prefixy v 3. oktetu stejný princip: /21 → maska `255.255.248.0` → blok 
 - blok se hledá v **oktetu, kde maska končí**, ne vždy v posledním
 - [[VLSM]]: vždy od největší podsítě, jinak se bloky nezarovnají
 
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/subnetting.html" width="100%" height="720" style="border:none"></iframe>
+
 **Souvisí:** [[VLSM]], [[maska podsítě]], [[délka prefixu]], [[IPv4_adresovani]]

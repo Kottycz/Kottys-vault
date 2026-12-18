@@ -72,6 +72,13 @@ Pointa: provoz mezi dvěma [[VLAN]] musí **až na router a zpátky po stejném 
 
 **Srovnání obou stran:** vyvedené VLAN u S-L3 jsou **stejná funkce jako podrozhraní routeru vlevo**. Router má pro každou VLAN [[subinterface|podrozhraní]], switch vrstvy 3 má pro každou VLAN virtuální rozhraní ([[SVI]]). V obou případech zařízení umí s VLAN pracovat a směrovat mezi nimi, rozdíl je jen v tom, že S-L3 to dělá sám uvnitř a provoz nemusí po trunku k routeru a zpátky.
 
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/intervlan-roas-l3.html" width="100%" height="720" style="border:none"></iframe>
+
 **Souvisí:** [[Inter-VLAN routing]], [[Router-on-a-Stick]], [[subinterface]], [[přepínač vrstvy 3|switch vrstvy 3]], [[SVI]], [[VLAN]], [[VLAN trunk]], [[802.1Q]], [[nativní VLAN]], [[router]], [[směrovací tabulka]], [[příkazy show]], [[default gateway]], [[Sprava_switche_SVI]]
 
 **Předchozí:** [[VLAN_cast_2]]

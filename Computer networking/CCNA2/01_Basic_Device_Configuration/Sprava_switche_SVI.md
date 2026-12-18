@@ -51,3 +51,10 @@ Vlan99        [down/down]
 ```
 
 [[IP adresa|IP]] adresa na [[SVI]] slouží **jen ke vzdálené správě**, switch podle ní nesmí routovat pakety L3. Další krok: [[Telnet_a_SSH]].
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/svi-sprava.html" width="100%" height="720" style="border:none"></iframe>

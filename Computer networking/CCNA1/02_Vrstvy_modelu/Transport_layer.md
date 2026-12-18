@@ -97,3 +97,10 @@ Příkaz **netstat** – zobrazí aktivní spojení.
 ### Opětovné sestavení UDP datagramu
 
 UDP jednoduše znovu sestaví data v pořadí, v jakém byla přijata, a přepošle je aplikaci. Pokud je pořadí dat pro aplikaci důležité, musí si to aplikace ohlídat sama.
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/transportni-vrstva.html" width="100%" height="720" style="border:none"></iframe>

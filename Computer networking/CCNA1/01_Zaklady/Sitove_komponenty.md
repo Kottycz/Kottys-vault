@@ -41,3 +41,10 @@ Média poskytují kanál, kterým zpráva putuje od zdroje k cíli. Moderní sí
 - **Kovové dráty v kabelech** ([[UTP]], [[STP kabel|STP]]) – data kódována do elektrických impulsů.
 - **Skleněná nebo plastová vlákna** ([[optické vlákno|optický kabel]]) – data kódována do světelných pulzů.
 - **Bezdrátový přenos** ([[WLAN]]) – data kódována modulací specifických frekvencí elektromagnetických vln.
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/sitove-komponenty.html" width="100%" height="720" style="border:none"></iframe>

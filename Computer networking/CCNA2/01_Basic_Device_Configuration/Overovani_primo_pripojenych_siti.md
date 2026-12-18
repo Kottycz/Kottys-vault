@@ -67,3 +67,10 @@ line vty 0 4
 
 R1# show ip interface brief | include up
 ```
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/show-ip-route.html" width="100%" height="720" style="border:none"></iframe>

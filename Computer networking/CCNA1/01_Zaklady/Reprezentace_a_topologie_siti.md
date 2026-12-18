@@ -11,3 +11,10 @@
 **Fyzické [[topologie|topologické]] diagramy** – znázorňují fyzické umístění zprostředkujících zařízení a kabelové instalace. Označují se i místnosti, ve kterých se zařízení nacházejí.
 
 **Diagramy logické topologie** – znázorňují zařízení, [[port|porty]] a adresovací schéma sítě. Je vidět, která koncová zařízení jsou připojena, ke kterým zprostředkujícím zařízením a jaká média se používají.
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/topologie-diagramy.html" width="100%" height="720" style="border:none"></iframe>

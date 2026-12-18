@@ -77,3 +77,10 @@ show ipv6 route
 ## Subnet an IPv6 Network
 
 Podsítě se dělí pomocí pole ID podsítě (např. 0001 až 0005 pro 5 podsítí). Každá podsíť /64 poskytne mnohem víc adres, než bude kdy potřeba.
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/ipv6-adresovani.html" width="100%" height="720" style="border:none"></iframe>

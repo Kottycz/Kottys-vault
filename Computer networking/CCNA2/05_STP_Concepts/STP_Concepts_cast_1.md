@@ -39,6 +39,7 @@ Spanning tree je na switchích Cisco **ve výchozím nastavení povolen**, aby s
 
 
 
+
 ### Algoritmus
 
 1. Výběr **"[[root bridge|Root bridge]]"** (bridge = switch)
@@ -53,6 +54,13 @@ Spanning tree je na switchích Cisco **ve výchozím nastavení povolen**, aby s
    je **algoritmus opakován** (a např. redundantní cesta (cesty) jsou aktivovány).
 
 Laboratorní úloha ala video 5.1.8
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/stp-koncepty.html" width="100%" height="720" style="border:none"></iframe>
 
 
 

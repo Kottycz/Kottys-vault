@@ -23,3 +23,10 @@ Mezery se používají k jasnému vymezení částí příkazu.
 
 - `?` – přístup ke kontextové nápovědě v rozhraní příkazového řádku.
 - `Tab` – dokončí částečné zadání názvu příkazu.
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/struktura-prikazu.html" width="100%" height="720" style="border:none"></iframe>

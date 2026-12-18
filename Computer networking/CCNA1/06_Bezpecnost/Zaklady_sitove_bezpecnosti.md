@@ -146,4 +146,11 @@ Telnet zjednodušuje vzdálený přístup k zařízením, ale není bezpečný. 
 
 Typ služeb, které jsou ve výchozím nastavení zapnuté, se bude lišit v závislosti na verzi systému IOS.
 
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/bezpecnost-utoky.html" width="100%" height="720" style="border:none"></iframe>
+
 **Souvisí:** [[firewall]], [[SSH]], [[Telnet]], [[IOS]], [[MAC adresa]], [[port]], [[malware]], [[DoS-DDoS]], [[MITM]], [[AAA]], [[SPI]], [[koncový bod]]

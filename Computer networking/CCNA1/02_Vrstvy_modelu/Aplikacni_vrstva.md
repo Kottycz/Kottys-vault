@@ -81,3 +81,10 @@ DHCP může přidělovat IP adresy na konfigurovatelné časové období – **d
 ## File Transfer Protocol ([[FTP]])
 
 FTP byl vyvinut pro přenos dat mezi klientem a serverem. FTP klient je aplikace běžící na počítači, používaná k odesílání a stahování dat z FTP serveru.
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/aplikacni-vrstva.html" width="100%" height="720" style="border:none"></iframe>

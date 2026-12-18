@@ -35,6 +35,13 @@ Soubor propojených switchů tvoří jednu [[broadcast doména|broadcast doménu
 
 Switche LAN mají speciální vlastnosti, které jim pomáhají zmírnit přetížení sítě. Ve výchozím nastavení se propojené porty switchů pokoušejí navázat spojení v [[full-duplex|plném duplexu]], čímž eliminují kolizní domény. Každý plně duplexní port switche poskytuje plnou šířku pásma zařízení nebo zařízením, která jsou k tomuto portu připojena. [[full-duplex|Plně duplexní]] připojení dramaticky zvýšila výkon sítě [[LAN]] a jsou vyžadována pro rychlosti Ethernetu 1 Gb/s a vyšší.
 
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/prepinani-mac-tabulka.html" width="100%" height="720" style="border:none"></iframe>
+
 **Souvisí:** [[Ethernet_Switching]], [[Data_link]], [[MAC adresa]], [[Porty_duplex_a_Auto_MDIX]], [[Overovani_switche_a_chyby_rozhrani]], [[duplex]], [[auto-negotiation]], [[CSMA-CD]], [[router]], [[kolize]]
 
 **Další:** [[VLAN_cast_1]]

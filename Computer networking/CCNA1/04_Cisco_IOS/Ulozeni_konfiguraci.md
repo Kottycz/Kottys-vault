@@ -25,3 +25,10 @@ copy running-config startup-config
 ```
 erase startup-config
 ```
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/ulozeni-konfigurace.html" width="100%" height="720" style="border:none"></iframe>

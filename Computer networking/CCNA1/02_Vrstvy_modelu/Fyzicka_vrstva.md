@@ -52,3 +52,10 @@ Bezdrátové připojení je dnes primární způsob připojení k domácím i po
 **Typy:** Wi-Fi ([[IEEE]] 802.11), Bluetooth (IEEE 802.15), WiMAX (IEEE 802.16), Zigbee (IEEE 802.15.4).
 
 **Bezdrátová lokální síť ([[WLAN]]):** bezdrátový přístupový bod ([[AP]]) koncentruje bezdrátové signály od uživatelů a připojuje je ke stávající síťové infrastruktuře na měděných kabelech (např. Ethernet).
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/fyzicka-vrstva.html" width="100%" height="720" style="border:none"></iframe>

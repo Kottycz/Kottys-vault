@@ -25,3 +25,10 @@ Ethernet je dnes nejběžnější technologií lokálních sítí ([[LAN]]).
 Switche mají jedno nebo více **virtuálních rozhraní [[switch|switche]] ([[SVI]])**. Virtuální rozhraní umožňuje vzdáleně spravovat switch přes síť pomocí IPv4 a [[IPv6]].
 
 **Poznámka:** Switch vrstvy 2 nepotřebuje IP adresu. IP adresa přiřazená rozhraní SVI slouží jen pro vzdálený přístup ke switchi – pro samotné operace switche není nezbytná.
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/porty-a-adresy.html" width="100%" height="720" style="border:none"></iframe>

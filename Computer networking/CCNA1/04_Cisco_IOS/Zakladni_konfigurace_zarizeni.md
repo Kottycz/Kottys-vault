@@ -46,3 +46,10 @@ Ověření příkazem `show running-config`.
 ## Zprávy v bannerech
 
 Banner MOTD se konfiguruje příkazem `banner motd` (viz Základní konfigurace [[router|routeru]]).
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/zakladni-konfigurace-zarizeni.html" width="100%" height="720" style="border:none"></iframe>

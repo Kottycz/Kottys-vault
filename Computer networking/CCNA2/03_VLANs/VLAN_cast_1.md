@@ -50,6 +50,13 @@ Celý soubor `vlan.dat` lze smazat pomocí příkazu `delete flash:vlan.dat` v [
 
 Chcete-li obnovit tovární nastavení switche Catalyst, odpojte od switche všechny kabely kromě konzolového a napájecího kabelu. Poté zadejte příkaz `erase startup-config` privilegovaný EXEC režim následovaný příkazem `delete vlan.dat`.
 
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/vlan-zaklady.html" width="100%" height="720" style="border:none"></iframe>
+
 **Souvisí:** [[VLAN]], [[SVI]], [[Sprava_switche_SVI]], [[startup-config]], [[IOS]], [[Zakladni_konfigurace_zarizeni]], [[Ulozeni_konfiguraci]], [[Navigace_v_IOSu]], [[Ethernet_Switching]], [[Data_link]], [[Koncepty_prepinani]]
 
 **Předchozí:** [[Koncepty_prepinani]]

@@ -17,3 +17,10 @@
 ## Konvergované sítě
 
 Přenos hlasu ([[VoIP]]), videa a dat po jedné společné síťové infrastruktuře.
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/internetove-pripojeni.html" width="100%" height="720" style="border:none"></iframe>

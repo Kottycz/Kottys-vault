@@ -66,3 +66,10 @@ Příklad: [[UDP]].
 Termín **hostitelé** se vztahuje na zařízení v síti, kterým je pro komunikační účely přiřazeno číslo identifikující je v rámci konkrétní sítě – **[[IP adresa]]**. IP adresa identifikuje hostitele i síť, ke které je připojen.
 
 Příklad klientského softwaru: webový prohlížeč (Chrome, Firefox).
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/zakladni-pojmy.html" width="100%" height="720" style="border:none"></iframe>

@@ -24,3 +24,10 @@ QoS je v dnešních sítích stále důležitějším požadavkem – dává pri
 - **Důvěrnost** – k datům mají přístup a mohou je číst pouze zamýšlení a oprávnění příjemci.
 - **Integrita** – zaručuje, že informace nebyly během přenosu ze zdroje k cíli změněny (viz [[FCS]], [[CRC]]).
 - **Dostupnost** – zajišťuje oprávněným uživatelům včasný a spolehlivý přístup k datovým službám.
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/spolehlive-site.html" width="100%" height="720" style="border:none"></iframe>

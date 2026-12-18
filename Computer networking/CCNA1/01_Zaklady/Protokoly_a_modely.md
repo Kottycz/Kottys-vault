@@ -126,3 +126,10 @@ Síťová a datová linková vrstva jsou zodpovědné za doručování dat ze zd
 **Zařízení ve stejné síti:** zdrojová IPv4 = PC1 `192.168.1.110`, cílová IPv4 = [[FTP]] server `192.168.1.9`.
 
 **Zařízení ve vzdálené síti:** zdrojová IPv4 = PC1 `192.168.1.110`, cílová IPv4 = webový server `172.16.1.99`.
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/protokoly-modely.html" width="100%" height="720" style="border:none"></iframe>

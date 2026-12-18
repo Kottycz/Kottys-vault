@@ -28,3 +28,10 @@ Každé „x" je jeden **[[hextet]]** = 16 bitů = čtyři hexadecimální čís
 | 15 | 1111 | F |
 
 Jedna hexadecimální číslice odpovídá přesně čtyřem bitům – proto se hex používá tam, kde by binární zápis byl nepřehledně dlouhý.
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/ciselne-soustavy.html" width="100%" height="720" style="border:none"></iframe>

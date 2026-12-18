@@ -71,4 +71,11 @@ Catalyst 2960: LED 1–6 vlevo, tlačítko **Mode** (7) přepíná režim LED po
 - blikající oranžová = PoE vypnuto kvůli chybě
 - oranžová = PoE na portu zakázáno
 
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/boot-switche.html" width="100%" height="720" style="border:none"></iframe>
+
 Související: [[Navigace_v_IOSu]], [[Ulozeni_konfiguraci]]

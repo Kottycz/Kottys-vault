@@ -52,6 +52,13 @@ Viz.tabulka kombinací nastavení pro obě strany.
 show dtp interfaces
 ```
 
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/trunk-dtp.html" width="100%" height="720" style="border:none"></iframe>
+
 **Souvisí:** [[VLAN]], [[VLAN trunk]], [[DTP]], [[nativní VLAN]], [[802.1Q]], [[Data_link]], [[Sprava_switche_SVI]], [[Zakladni_konfigurace_zarizeni]], [[Navigace_v_IOSu]], [[příkazy show]], [[Koncepty_prepinani]]
 
 **Předchozí:** [[VLAN_cast_1]]

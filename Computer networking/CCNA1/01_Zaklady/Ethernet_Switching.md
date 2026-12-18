@@ -53,3 +53,10 @@ Příklad: [[IEEE]] přiřadilo Ciscu OUI `00-60-2F`. Cisco nakonfiguruje zaří
 **Mechanismy autodetekce** – ethernetové mechanismy umožňující automaticky se dohodnout na parametrech komunikace (autonegotiation) – rychlost a [[full-duplex|duplex]].
 
 **Detekce typu kabelu [[Auto-MDIX]]** – síťové karty dokážou automaticky detekovat typ kabelu (rozhraní MDI a MDIX).
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/ethernet-ramec.html" width="100%" height="720" style="border:none"></iframe>

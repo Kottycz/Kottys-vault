@@ -15,3 +15,10 @@
 
 - **Antivirus a antispyware** – chrání koncová zařízení před napadením škodlivým softwarem.
 - **Filtrování [[firewall|firewallem]]** – blokuje neoprávněný přístup do sítě a ze sítě. Může jít o hostitelský firewall (zabraňuje neoprávněnému přístupu ke koncovému zařízení) nebo základní filtrovací službu na domácím [[router|routeru]] (zabraňuje přístupu z vnějšího světa do sítě).
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/trendy-zabezpeceni.html" width="100%" height="720" style="border:none"></iframe>

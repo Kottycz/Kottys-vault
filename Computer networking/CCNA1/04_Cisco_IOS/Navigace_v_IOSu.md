@@ -18,3 +18,10 @@ Viz [[IOS]].
 | `configure terminal` | Vstup do globální konfigurace |
 | `exit` | Návrat o jeden režim zpět |
 | `end` | Návrat přímo do privilegovaného režimu EXEC |
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/navigace-ios.html" width="100%" height="720" style="border:none"></iframe>

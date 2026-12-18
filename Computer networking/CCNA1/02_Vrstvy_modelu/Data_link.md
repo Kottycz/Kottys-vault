@@ -48,3 +48,10 @@ Na každém hopu podél cesty [[router]] provádí 4 základní Layer 2 funkce:
 - **Control** – identifikuje speciální služby řízení toku, např. [[QoS]] (Quality of Service) – dává prioritu určitým typům zpráv, např. [[VoIP]] je citlivé na zpoždění, proto dostává prioritu.
 - **Data** – obsahuje payload rámce (hlavičku paketu, hlavičku segmentu a data).
 - **Error Detection** – zařazeno za data, tvoří trailer rámce (viz [[FCS]]).
+
+
+
+
+## Animace
+
+<iframe src="https://animace-vault.netlify.app/data-link.html" width="100%" height="720" style="border:none"></iframe>
