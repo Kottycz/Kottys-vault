@@ -1,0 +1,38 @@
+/* Nadpisy každé úrovně jinou barvou + velikostí, ať je jasné, co je nadpis a co podnadpis.
+   Platí v náhledu (reading) i při psaní (live preview / source). */
+
+body {
+  --nh1: #6aa8e8;  /* H1 modrá */
+  --nh2: #e0a05a;  /* H2 oranžová */
+  --nh3: #7fc28a;  /* H3 zelená */
+  --nh4: #b39ddb;  /* H4 fialová */
+  --nh5: #d9c56b;  /* H5 žlutá */
+  --nh6: #9aa5b1;  /* H6 šedá */
+}
+body.theme-light {
+  --nh1: #1f5fa8;
+  --nh2: #b8651a;
+  --nh3: #2f7d3f;
+  --nh4: #6b4fa8;
+  --nh5: #8a7400;
+  --nh6: #5c6670;
+}
+
+body:is(.theme-dark,.theme-light) .markdown-rendered h1, body:is(.theme-dark,.theme-light) .HyperMD-header-1, body:is(.theme-dark,.theme-light) .cm-header-1 { color: var(--nh1) !important; }
+body:is(.theme-dark,.theme-light) .markdown-rendered h2, body:is(.theme-dark,.theme-light) .HyperMD-header-2, body:is(.theme-dark,.theme-light) .cm-header-2 { color: var(--nh2) !important; }
+body:is(.theme-dark,.theme-light) .markdown-rendered h3, body:is(.theme-dark,.theme-light) .HyperMD-header-3, body:is(.theme-dark,.theme-light) .cm-header-3 { color: var(--nh3) !important; }
+body:is(.theme-dark,.theme-light) .markdown-rendered h4, body:is(.theme-dark,.theme-light) .HyperMD-header-4, body:is(.theme-dark,.theme-light) .cm-header-4 { color: var(--nh4) !important; }
+body:is(.theme-dark,.theme-light) .markdown-rendered h5, body:is(.theme-dark,.theme-light) .HyperMD-header-5, body:is(.theme-dark,.theme-light) .cm-header-5 { color: var(--nh5) !important; }
+body:is(.theme-dark,.theme-light) .markdown-rendered h6, body:is(.theme-dark,.theme-light) .HyperMD-header-6, body:is(.theme-dark,.theme-light) .cm-header-6 { color: var(--nh6) !important; }
+
+/* velikost klesá s úrovní */
+body:is(.theme-dark,.theme-light) .markdown-rendered h1, body:is(.theme-dark,.theme-light) .HyperMD-header-1 { font-size: 1.9em !important; }
+body:is(.theme-dark,.theme-light) .markdown-rendered h2, body:is(.theme-dark,.theme-light) .HyperMD-header-2 { font-size: 1.5em !important; }
+body:is(.theme-dark,.theme-light) .markdown-rendered h3, body:is(.theme-dark,.theme-light) .HyperMD-header-3 { font-size: 1.25em !important; }
+body:is(.theme-dark,.theme-light) .markdown-rendered h4, body:is(.theme-dark,.theme-light) .HyperMD-header-4 { font-size: 1.1em !important; }
+
+/* H1 podtržení, H2 svislá čára vlevo – na první pohled vidíš hlavní sekci */
+body:is(.theme-dark,.theme-light) .markdown-rendered h1 { border-bottom: 2px solid var(--nh1) !important; padding-bottom: 4px; }
+body:is(.theme-dark,.theme-light) .markdown-rendered h2 { border-left: 4px solid var(--nh2); padding-left: 10px; }
+body:is(.theme-dark,.theme-light) .HyperMD-header-2 { border-left: 4px solid var(--nh2); padding-left: 10px !important; }
+

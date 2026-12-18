@@ -3,7 +3,8 @@
   "cssTheme": "Primary",
   "enabledCssSnippets": [
     "nmap-tmave-diagramy",
-    "tmavy-vizual"
+    "tmavy-vizual",
+    "nadpisy-barevne"
   ],
   "baseFontSize": 15,
   "baseFontSizeAction": true,
