@@ -48,4 +48,4 @@ body.theme-light, body.theme-dark, body.css-settings-manager {
 }
 
 /* mezery: nad nadpisem víc, pod nadpisem míň (v režimu čtení se prázdné řádky slučují, tohle to dorovná) */
-body:is(.theme-dark,.theme-light) .markdown-rendered :is(h1,h2,h3,h4,h5,h6) { margin-top: 2.8em !important; margin-bottom: 0.9em !important; }
+body:is(.theme-dark,.theme-light) .markdown-rendered :is(h1,h2,h3,h4,h5,h6) { margin-top: 2.8em !important; margin-bottom: 0.5em !important; }
