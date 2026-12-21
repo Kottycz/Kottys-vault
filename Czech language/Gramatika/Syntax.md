@@ -275,4 +275,46 @@ Ano, přesně takhle <span style="text-decoration: underline wavy red">jsem</spa
 
 ---
 
+## Chyby v syntaxi
+
+### 1) Anakolut
+
+- **[[anakolut|Anakolut]]** = **vybočení z větné stavby**
+- uprostřed věty se najednou mluvnicky nenáležitě **změní její stavba**
+
+Ti, kdo se přihlásili na exkurzi, se sejdeme před školou v 7 hodin. (správně: … se **sejdou** …)
+Chlapci večer, když přišli domů, byla jim zima. (správně: **Chlapcům** byla večer, když přišli domů, zima.)
+
+### 2) Zeugma
+
+- **[[zeugma|Zeugma]]** = **spřežení vazeb**
+- ve větě jsou **dvě slovesa**, z nichž každé vyžaduje doplnění v **jiném pádě**, a místo toho jsou chybně doplněna **jediným tvarem**
+
+Vychovatelka dohlíží a pečuje o děti. (správně: … dohlíží **na děti** a pečuje **o ně**.)
+Pravidelně pečujte a zalévejte květiny. (správně: … pečujte **o květiny** a zalévejte **je**.)
+
+### 3) Kontaminace
+
+- **[[kontaminace|Kontaminace]]** = **směšování vazeb**
+- správná vazba slov je **zaměněna s jinou**, která jí je podobná
+
+Musíme se zamýšlet o svém budoucím povolání. (správně: … zamýšlet **nad svým budoucím povoláním**.)
+Po přestávce opět začal pokračovat na své práci. (správně: … pokračovat **ve své práci**.)
+
+### 4) Atrakce
+
+- **[[atrakce|Atrakce]]** = **skladební spodoba**
+- tvary sousedních slov se nenáležitě **přizpůsobují** (především **pádem**)
+
+Spoustě lidem to nedojde. (správně: … spoustě **lidí** …)
+Často to ve většině případech tak bývá. (správně: … ve většině **případů** …)
+
+> [!tip] Jak je od sebe rozeznat
+> - **anakolut** – věta začne jednou stavbou a **skončí jinou** (nesedí podmět s přísudkem, rozpadne se)
+> - **zeugma** – **dvě slovesa, jeden společný předmět**, ale každé sloveso chce jiný pád/předložku
+> - **kontaminace** – **jedno sloveso** má špatnou předložku/pád, vypůjčenou z podobného slova (*zamýšlet se o* ← *přemýšlet o*)
+> - **atrakce** – slovo dostane **pád podle souseda**, ne podle toho, na čem doopravdy závisí (*spoustě lidem*)
+
+---
+
 Cvičení: [[Syntax_cviceni]]
