@@ -112,17 +112,14 @@ Předložka, spojka, částice a citoslovce se neurčuje jako samostatný větn�
 - **[[přívlastek|Přívlastek]] volný** – bohatě rozvitý přívlastek, jehož základem je přídavné jméno; můžeme jej z věty vypustit, aniž by se změnil její smysl; oddělen z obou stran čárkami (<u style="text-decoration-color: blue">Noviny</u>, **dodávané i do našich schránek**, <span style="text-decoration: underline wavy red">se tisknou</span> během noci.)
 - **[[přívlastek|Přívlastek]] těsný** – bohatě rozvitý přívlastek, jehož základem je přídavné jméno; nemůžeme ho z věty vypustit, protože by se její smysl změnil (<u style="text-decoration-color: blue">Studenti</u> **dosahující vynikajících výsledků** <span style="text-decoration: underline wavy red">bývají</span> na naší škole <span style="text-decoration: underline wavy red">odměněni</span>.)
 
-<<<<<<< HEAD
 
 
 
 
 # Souvětí
-=======
 ---
 
 ## Souvětí
->>>>>>> origin/main
 
 [[souvětí]] = spojení **dvou a více vět** (každá má vlastní [[přísudek]]). Dvě základní skupiny:
 
@@ -281,7 +278,7 @@ Ano, přesně takhle <span style="text-decoration: underline wavy red">jsem</spa
 
 - **[[anakolut|Anakolut]]** = **vybočení z větné stavby**
 - uprostřed věty se najednou mluvnicky nenáležitě **změní její stavba**
-
+- nějak začnu prvni větu do ní vložím druhou ale tu prvni neukončím
 Ti, kdo se přihlásili na exkurzi, se sejdeme před školou v 7 hodin. (správně: … se **sejdou** …)
 Chlapci večer, když přišli domů, byla jim zima. (správně: **Chlapcům** byla večer, když přišli domů, zima.)
 
