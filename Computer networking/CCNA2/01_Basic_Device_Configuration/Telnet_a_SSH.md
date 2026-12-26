@@ -99,6 +99,6 @@ Connection Version Mode Encryption Hmac       State            Username
 
 ## Animace
 
-<iframe src="https://animace-vault.netlify.app/telnet-ssh.html" width="100%" height="720" style="border:none"></iframe>
+<iframe src="https://animace-vault.netlify.app/telnet-ssh.html" width="100%" height="900" style="border:none"></iframe>
 
 Související: [[Zakladni_konfigurace_zarizeni]] (hesla, [[VTY]] v CCNA1), [[banner MOTD]]

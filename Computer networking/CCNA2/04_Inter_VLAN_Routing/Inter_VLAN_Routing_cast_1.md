@@ -77,7 +77,7 @@ Pointa: provoz mezi dvěma [[VLAN]] musí **až na router a zpátky po stejném 
 
 ## Animace
 
-<iframe src="https://animace-vault.netlify.app/intervlan-roas-l3.html" width="100%" height="720" style="border:none"></iframe>
+<iframe src="https://animace-vault.netlify.app/intervlan-roas-l3.html" width="100%" height="900" style="border:none"></iframe>
 
 **Souvisí:** [[Inter-VLAN routing]], [[Router-on-a-Stick]], [[subinterface]], [[přepínač vrstvy 3|switch vrstvy 3]], [[SVI]], [[VLAN]], [[VLAN trunk]], [[802.1Q]], [[nativní VLAN]], [[router]], [[směrovací tabulka]], [[příkazy show]], [[default gateway]], [[Sprava_switche_SVI]]
 

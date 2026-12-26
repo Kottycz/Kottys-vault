@@ -87,4 +87,4 @@ FTP byl vyvinut pro přenos dat mezi klientem a serverem. FTP klient je aplikace
 
 ## Animace
 
-<iframe src="https://animace-vault.netlify.app/aplikacni-vrstva.html" width="100%" height="720" style="border:none"></iframe>
+<iframe src="https://animace-vault.netlify.app/aplikacni-vrstva.html" width="100%" height="900" style="border:none"></iframe>

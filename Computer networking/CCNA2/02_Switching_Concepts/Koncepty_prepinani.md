@@ -40,7 +40,7 @@ Switche LAN mají speciální vlastnosti, které jim pomáhají zmírnit přetí
 
 ## Animace
 
-<iframe src="https://animace-vault.netlify.app/prepinani-mac-tabulka.html" width="100%" height="720" style="border:none"></iframe>
+<iframe src="https://animace-vault.netlify.app/prepinani-mac-tabulka.html" width="100%" height="900" style="border:none"></iframe>
 
 **Souvisí:** [[Ethernet_Switching]], [[Data_link]], [[MAC adresa]], [[Porty_duplex_a_Auto_MDIX]], [[Overovani_switche_a_chyby_rozhrani]], [[duplex]], [[auto-negotiation]], [[CSMA-CD]], [[router]], [[kolize]]
 

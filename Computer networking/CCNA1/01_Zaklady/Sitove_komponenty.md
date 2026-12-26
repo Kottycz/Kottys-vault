@@ -47,4 +47,4 @@ Média poskytují kanál, kterým zpráva putuje od zdroje k cíli. Moderní sí
 
 ## Animace
 
-<iframe src="https://animace-vault.netlify.app/sitove-komponenty.html" width="100%" height="720" style="border:none"></iframe>
+<iframe src="https://animace-vault.netlify.app/sitove-komponenty.html" width="100%" height="900" style="border:none"></iframe>

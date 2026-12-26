@@ -59,4 +59,4 @@ Příklad: [[IEEE]] přiřadilo Ciscu OUI `00-60-2F`. Cisco nakonfiguruje zaří
 
 ## Animace
 
-<iframe src="https://animace-vault.netlify.app/ethernet-ramec.html" width="100%" height="720" style="border:none"></iframe>
+<iframe src="https://animace-vault.netlify.app/ethernet-ramec.html" width="100%" height="900" style="border:none"></iframe>

@@ -55,7 +55,7 @@ Chcete-li obnovit tovární nastavení switche Catalyst, odpojte od switche vše
 
 ## Animace
 
-<iframe src="https://animace-vault.netlify.app/vlan-zaklady.html" width="100%" height="720" style="border:none"></iframe>
+<iframe src="https://animace-vault.netlify.app/vlan-zaklady.html" width="100%" height="900" style="border:none"></iframe>
 
 **Souvisí:** [[VLAN]], [[SVI]], [[Sprava_switche_SVI]], [[startup-config]], [[IOS]], [[Zakladni_konfigurace_zarizeni]], [[Ulozeni_konfiguraci]], [[Navigace_v_IOSu]], [[Ethernet_Switching]], [[Data_link]], [[Koncepty_prepinani]]
 

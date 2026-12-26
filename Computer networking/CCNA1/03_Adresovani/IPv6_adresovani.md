@@ -83,4 +83,4 @@ Podsítě se dělí pomocí pole ID podsítě (např. 0001 až 0005 pro 5 podsí
 
 ## Animace
 
-<iframe src="https://animace-vault.netlify.app/ipv6-adresovani.html" width="100%" height="720" style="border:none"></iframe>
+<iframe src="https://animace-vault.netlify.app/ipv6-adresovani.html" width="100%" height="900" style="border:none"></iframe>

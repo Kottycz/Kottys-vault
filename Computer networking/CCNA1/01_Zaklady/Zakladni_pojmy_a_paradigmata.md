@@ -72,4 +72,4 @@ Příklad klientského softwaru: webový prohlížeč (Chrome, Firefox).
 
 ## Animace
 
-<iframe src="https://animace-vault.netlify.app/zakladni-pojmy.html" width="100%" height="720" style="border:none"></iframe>
+<iframe src="https://animace-vault.netlify.app/zakladni-pojmy.html" width="100%" height="900" style="border:none"></iframe>
